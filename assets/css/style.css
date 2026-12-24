@@ -1210,7 +1210,7 @@ html[_mstlang] .feature-card ul li {
     animation: none !important;
 }
 
-.community-comments-panel .review-card:nth-child(n+8) {
+.community-comments-panel .review-card:nth-child(n+9) {
     display: none;
 }
 
