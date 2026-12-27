@@ -148,3 +148,5 @@ body > header.container .hamburger-btn { margin: 0 !important; }
         transform: none !important;
     }
 }
+
+body > header.container .logo .logo-two { margin-left: .04em; color: #ff9d00; font-weight: 800; }

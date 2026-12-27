@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LuckyTools | Premium Premiere Pro Plugins</title>
-    <meta name="description" content="LuckyTools is the all-in-one premium Premiere Pro plugin built to automate tedious editing tasks and keep your creativity moving.">
+    <title>LuckyTools 2 | Premiere Pro plugin for Windows</title>
+    <meta name="description" content="LuckyTools 2 puts effects, presets, curves and your files one shortcut away in Premiere Pro 2026 and later.">
     <link rel="canonical" href="https://getluckytools.com/">
 
     <!-- Social link preview: Discord, WhatsApp, LinkedIn, Facebook and more -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LuckyTools">
-    <meta property="og:title" content="LuckyTools | Premium Premiere Pro Plugin">
+    <meta property="og:title" content="LuckyTools 2 | Premiere Pro plugin for Windows">
     <meta property="og:description" content="The all-in-one Premiere Pro plugin for faster, smarter editing. Automate tedious tasks and focus on your creativity.">
     <meta property="og:url" content="https://getluckytools.com/">
     <meta property="og:image" content="https://getluckytools.com/assets/images/luckytools-social-preview-stacked.png?v=1">
@@ -23,7 +23,7 @@
 
     <!-- X / Twitter large image card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="LuckyTools | Premium Premiere Pro Plugin">
+    <meta name="twitter:title" content="LuckyTools 2 | Premiere Pro plugin for Windows">
     <meta name="twitter:description" content="The all-in-one Premiere Pro plugin for faster, smarter editing. Automate tedious tasks and focus on your creativity.">
     <meta name="twitter:image" content="https://getluckytools.com/assets/images/luckytools-social-preview-stacked.png?v=1">
     <meta name="twitter:image:alt" content="LuckyTools premium all-in-one editing plugin for Adobe Premiere Pro">
@@ -774,10 +774,13 @@
     </style>
     <link rel="stylesheet" href="css/index-refresh.css?v=20">
     <link rel="stylesheet" href="css/inline-youtube.css?v=1">
-    <link rel="stylesheet" href="css/header-unified.css?v=4">
-    <link rel="stylesheet" href="css/purchase-modal.css?v=2">
-    <link rel="stylesheet" href="css/payment-methods.css?v=2">
+    <link rel="stylesheet" href="css/header-unified.css?v=5">
+    <link rel="stylesheet" href="css/purchase-modal.css?v=3">
+    <link rel="stylesheet" href="css/payment-methods.css?v=3">
     <link rel="stylesheet" href="css/footer-unified.css?v=2">
+    <link rel="stylesheet" href="css/luckytools-2.css?v=7">
+    <script src="assets/js/holiday-offer.js?v=7"></script>
+    <script src="assets/js/luckytools-2.js?v=4"></script>
 </head>
 
 <body data-templates-enabled="false">
@@ -790,11 +793,15 @@
         <div class="blob blob-2"></div>
     </div>
 
+    <div class="offer-bar" data-offer-only hidden>
+        <strong><span data-offer="name">Insane holiday price</span>: <span data-offer="percent">75% off</span> LuckyTools 2</strong>
+        <span>Ends in <span data-offer="days">00</span>d <span data-offer="hours">00</span>h <span data-offer="minutes">00</span>m <span data-offer="seconds">00</span>s</span>
+    </div>
     <header class="container">
         <div class="logo">
             <a href="index.html" style="text-decoration: none; color: inherit; display: inline-flex; align-items: center; gap: 10px;">
                 <img src="assets/images/logo-demo.png" alt="Logo" class="header-logo">
-                LuckyTools
+                <span>LuckyTools <b class="logo-two">2</b></span>
             </a>
         </div>
         <nav>
@@ -924,20 +931,12 @@
                         <p>LuckyTools is an all-in-one premium plugin for Adobe Premiere Pro, packing multiple integrated panels designed to automate tedious tasks, streamline your workflow, and let you focus on what really matters: your creativity. Everything is a shortcut away &#9889;</p>
                         <div class="hero-actions">
                             <div class="main-actions">
-                                <div class="price-box" id="dealPriceBox">
-                                    <div class="coming-soon bounce-anim" id="dealBadge" translate="no" hidden data-deal-hidden="true">Black Friday ends in <span id="dealTimer">9d 00h 00m</span></div>
-                                    <span class="price-strikethrough" id="dealOriginalPrice" hidden data-deal-hidden="true">$70</span>
-                                    <span class="price-current" id="dealCurrentPrice" data-regular-price="$70" data-deal-price="$69.99">$70</span>
-                                </div>
                                 <a href="#" id="buyNowBtn" class="btn-download" data-purchase-trigger>
                                     <i class="fas fa-shopping-cart"></i> Buy Now
                                 </a>
                             </div>
                             <div class="license-info-simple">
-                                <i class="fas fa-check-circle"></i> One-time payment. Perpetual access. <a href="licenses.html" class="more-info-link">1 year of maintenance included.</a>
-                            </div>
-                            <div class="discount-code" id="discountBox" title="Click to copy code" translate="no" hidden data-deal-hidden="true">
-                                Use code: <span class="code-highlight" id="promoCode">LUCKYFRIDAY</span> to get this deal!
+                                <i class="fas fa-check-circle"></i> One-time payment. Perpetual access. <a href="licenses.html" class="more-info-link">See license details.</a>
                             </div>
                         </div>
                     </div>
@@ -987,69 +986,109 @@
         </section>
         </div>
         
-        <!-- CURRENT MINIMAL HERO -->
-        <section class="hero-fullwidth" style="background:#080808;padding:60px 40px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:40px;border-bottom:1px solid #1a1a1a;">
-            <div class="hero-text-minimal" style="flex:1;min-width:300px;max-width:600px;">
-                <div class="hero-platform-badges" aria-label="Compatibility">
-                    <span><img src="assets/images/premiere.png" alt=""> Premiere Pro 2026+</span>
-                    <span><img src="assets/images/windows.png" alt=""> Windows</span>
-                </div>
-
-                <div style="display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap;align-items:center;">
-                    <div class="badge-pill hero-editor-proof" aria-label="Trusted by more than 9,000 editors">
-                        <span class="hero-editor-avatars" aria-hidden="true">
-                            <span class="hero-editor-avatar"><i class="fas fa-user"></i></span>
-                            <span class="hero-editor-avatar"><i class="fas fa-user"></i></span>
-                            <span class="hero-editor-avatar"><i class="fas fa-user"></i></span>
-                            <span class="hero-editor-avatar"><i class="fas fa-user"></i></span>
-                            <span class="hero-editor-count">+9k</span>
-                        </span>
-                        <span class="hero-editor-proof-copy">By Editors. For Editors.</span>
-                        <i class="fas fa-bolt hero-editor-bolt" aria-hidden="true"></i>
+        <!-- LUCKYTOOLS 2 HERO -->
+        <section class="lt2-hero">
+            <canvas class="lt2-snow" data-snow aria-hidden="true"></canvas>
+            <div class="lt2-lights" aria-hidden="true"></div>
+            <div class="lt2-copy">
+                <div class="lt2-meta">
+                    <div class="hero-platform-badges" aria-label="Compatibility">
+                        <span><img src="assets/images/premiere.png" alt=""> Premiere Pro 2026+</span>
+                        <span><img src="assets/images/windows.png" alt=""> Windows</span>
                     </div>
                     <a class="hero-support-busco" href="https://x.com/BuscoEditor" target="_blank" rel="noopener noreferrer">
-                        <img src="assets/images/busco.jpg" alt="Busco Editor"> Supported by Busco Editor
+                        <img src="assets/images/busco.jpg" alt=""> Supported by Busco Editor
                     </a>
                 </div>
-
-                <h1 translate="no" style="font-family:'Outfit',sans-serif;font-size:clamp(2.5rem,4vw,4rem);font-weight:800;line-height:1.1;margin-bottom:20px;color:#fff;letter-spacing:-1px;">
-                    Premium editing <br><span style="color:var(--accent-color);">plugin. All-in-one.</span>
-                </h1>
-                <p style="font-size:1.1rem;color:#aaa;margin-bottom:30px;line-height:1.6;">
-                    Make your videos impossible to ignore. LuckyTools automates tedious tasks in Premiere Pro so you can focus on creativity.
-                </p>
-
-                <div class="hero-cta-block">
-                    <div class="hero-actions-minimal" style="display:flex;align-items:center;gap:20px;">
-                        <a href="#" class="btn-download" data-purchase-trigger>Buy Now <i class="fas fa-arrow-right"></i></a>
-                        <div class="price-box hero-sale-price" id="minimalDealPriceBox" style="font-family:'Outfit',sans-serif;" aria-label="Regular price: 70 US dollars">
-                            <small class="price-offer-label" id="minimalDealLabel" hidden data-deal-hidden="true">Black Friday offer</small>
-                            <span class="price-main-line"><span class="price-current" id="minimalDealCurrentPrice" data-regular-price="$70" data-deal-price="$69.99" style="font-weight:800;color:#fff;">$70</span><span class="price-currency">USD</span><span class="price-original-sale" id="minimalDealOriginalPrice" hidden data-deal-hidden="true">$70</span></span>
-                            <small class="price-payment-label">One-time payment</small>
-                        </div>
+                <h1 translate="no">LuckyTools <span>2</span></h1>
+                <p class="lt2-lead">Press one shortcut and a round menu opens at your cursor. Effects, presets, curves and the files on your PC are all in there, so you can stop digging through panels.</p>
+                    <div class="lt2-price">
+                        <strong data-offer="price">$80</strong>
+                        <del data-offer="regular" data-offer-only hidden aria-label="Regular price">$80</del>
+                        <span class="lt2-tag" data-offer="percent" data-offer-only hidden>75% off</span>
+                        <small>USD, one-time payment</small>
                     </div>
-                    <div class="hero-deal-notice" id="minimalDealNotice" hidden data-deal-hidden="true">
-                        <div class="deal-coupon-heading"><span>YOUR BLACK FRIDAY CODE</span><span class="deal-savings">SAVE $160.01</span></div>
-                        <button type="button" class="deal-coupon" id="minimalDealCopy" aria-label="Copy discount code LUCKYFRIDAY">
-                            <strong translate="no">LUCKYFRIDAY</strong>
-                            <span class="deal-copy-action"><i class="far fa-copy" aria-hidden="true"></i><span id="minimalDealCopyLabel">Copy code</span></span>
-                        </button>
-                        <span class="deal-coupon-hint" id="minimalDealCopyStatus" role="status">Apply at checkout to unlock the $69.99 price.</span>
-                        <div class="deal-countdown-heading"><span><i class="far fa-clock" aria-hidden="true"></i> BLACK FRIDAY ENDS IN</span><span>December 3, 2026</span></div>
-                        <div class="hero-deal-countdown" id="minimalDealTimer" role="timer" aria-label="9 days remaining">
-                            <span class="deal-time-unit"><strong id="minimalDealDays">09</strong><span>Days</span></span>
-                            <span class="deal-time-unit"><strong id="minimalDealHours">00</strong><span>Hours</span></span>
-                            <span class="deal-time-unit"><strong id="minimalDealMinutes">00</strong><span>Minutes</span></span>
-                            <span class="deal-time-unit"><strong id="minimalDealSeconds">00</strong><span>Seconds</span></span>
-                        </div>
-                    </div>
-                    <a href="luckysuite.html" class="hero-info-btn" aria-label="Learn more about LuckySuite">
-                        <i class="fas fa-circle-info" aria-hidden="true"></i> More Info
-                    </a>
+                <div class="lt2-actions">
+                    <a href="#" class="lt2-button lt2-button-buy" data-purchase-trigger>Buy LuckyTools 2</a>
+                    <a href="luckysuite.html" class="lt2-button lt2-button-more">See every tool</a>
+                </div>
+                    <p class="lt2-until" data-offer-only hidden>Offer ends <span data-offer="end">January 17</span>. Regular price: <span data-offer="regular">$80</span>.</p>
+            </div>
+            <div data-lucky-wheel></div>
+            <script>LuckyOffer.render(); document.querySelectorAll("[data-lucky-wheel]").forEach(LuckyWheel.mount);</script>
+            <svg class="lt2-drift" viewBox="0 0 1440 74" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 44C180 8 330 14 520 38S860 66 1040 34s290-28 400 2v38H0Z"/></svg>
+        </section>
+
+        <!-- WHAT'S NEW IN LUCKYTOOLS 2 -->
+        <section class="lt2-new" id="new" aria-labelledby="new-title">
+            <div class="lt2-feature">
+                <div class="lt2-panel" data-demo-curve aria-hidden="true">
+                    <svg viewBox="0 0 640 420">
+                        <text class="fx-head" x="24" y="34">Effect Controls</text>
+                        <path class="fx-line" d="M0 54H640M250 54V420"/>
+                        <text class="fx-badge" x="24" y="90">fx</text><text class="fx-name" x="52" y="90">Pop In</text>
+                        <text class="fx-prop" x="52" y="130">Position</text><text class="fx-prop" x="52" y="170">Scale</text>
+                        <path class="fx-line" d="M250 104H640M250 144H640M250 184H640"/>
+                        <path class="fx-key" d="M300 116l9 9-9 9-9-9ZM590 116l9 9-9 9-9-9ZM300 156l9 9-9 9-9-9ZM590 156l9 9-9 9-9-9Z"/>
+                        <path class="fx-grid" d="M250 238H640M250 366H640"/>
+                        <path class="fx-handle" d="M300 366L340 187M590 238L445 238"/>
+                        <path class="fx-curve" d="M300 366C340 187 445 238 590 238"/>
+                        <circle class="fx-grip" cx="340" cy="187" r="5"/><circle class="fx-grip" cx="445" cy="238" r="5"/>
+                        <path class="fx-key" d="M300 357l9 9-9 9-9-9ZM590 229l9 9-9 9-9-9Z"/>
+                        <path class="fx-playhead" data-playhead d="M0 60V420"/><circle class="fx-dot" data-dot r="7"/>
+                        <rect class="fx-monitor" x="24" y="212" width="202" height="164" rx="8"/>
+                        <g data-subject><rect class="fx-subject" x="-46" y="-46" width="92" height="92" rx="18"/></g>
+                    </svg>
+                </div>
+                <div class="lt2-feature-copy">
+                    <h2 id="new-title">Your presets arrive exactly as you saved them</h2>
+                    <dl>
+                        <div><dt>With their own name</dt><dd>Effect Controls shows the name of your preset, so you know what is on every clip.</dd></div>
+                        <div><dt>With their real curve</dt><dd>The original Premiere Pro easing is kept, handles included.</dd></div>
+                        <div><dt>With no added keyframes</dt><dd>If your preset has two keyframes, your clip gets two. They stay easy to move and edit.</dd></div>
+                    </dl>
+                    <p class="lt2-version-note"><strong>Requires Premiere Pro 2027 or later.</strong> In Premiere Pro 2026, LuckyTools 2 recreates the movement by adding keyframes.</p>
                 </div>
             </div>
 
-            <div class="hero-video-minimal" style="flex:1;min-width:300px;max-width:600px;">
+            <div class="lt2-feature lt2-feature-flip">
+                <div class="lt2-screen" data-demo-gift aria-hidden="true">
+                    <svg viewBox="0 0 320 200">
+                        <g class="gift-sparks"><path d="M160 88l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z"/><path d="M118 96l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/><path d="M204 96l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/></g>
+                        <path class="gift-box" d="M108 112h104v62a8 8 0 0 1-8 8h-88a8 8 0 0 1-8-8Z"/><path class="gift-ribbon" d="M150 112h20v70h-20Z"/>
+                        <g class="gift-lid"><path class="gift-bow" d="M160 86C140 52 108 66 122 82c7 7 24 6 38 4ZM160 86c20-34 52-20 38-4-7 7-24 6-38 4Z"/><rect class="gift-top" x="98" y="86" width="124" height="28" rx="6"/><path class="gift-ribbon" d="M150 86h20v28h-20Z"/></g>
+                    </svg>
+                </div>
+                <div class="lt2-feature-copy">
+                    <h2>And many more surprises. Discover them.</h2>
+                    <p>We left some of the best parts of LuckyTools 2 for you to find. Open the menu, start typing and see what turns up.</p>
+                </div>
+            </div>
+
+            <div class="lt2-more">
+                <article>
+                    <h3>A round menu you fill yourself</h3>
+                    <p>Pick the eight actions you use most. For everything else, start typing.</p>
+                </article>
+                <article>
+                    <h3>Search the files on your PC</h3>
+                    <p>Find footage, music and images, listen to or preview them, and click to put them on the timeline.</p>
+                </article>
+                <article>
+                    <h3>Curves you can keep editing</h3>
+                    <p>LuckyCurves writes eases into the handles of your own two keyframes, right where Premiere Pro keeps them. In Premiere Pro 2026, it adds keyframes instead.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- LUCKYTOOLS 1 -->
+        <section class="lt2-story" aria-labelledby="story-title">
+            <div>
+                <h2 id="story-title">It started with LuckyTools 1</h2>
+                <p>Nine panels and seven updates, shaped by editors who told us what slowed them down. LuckyTools 2 is built on that work.</p>
+                <a href="releases.html">See every update since the first version</a>
+            </div>
+            <div class="hero-video-minimal">
                 <div class="video-stack">
                     <div id="minimalVideoOne" class="premium-video-wrapper video-layer active inline-youtube-player" data-youtube-id="u5LMBOMJPqY" data-youtube-title="LuckySuite official promo" role="button" tabindex="0" aria-label="Play the LuckySuite official promo here">
                         <img class="inline-youtube-cover" src="https://i.ytimg.com/vi/u5LMBOMJPqY/maxresdefault.jpg" alt="LuckySuite official promo video thumbnail">
@@ -1094,7 +1133,7 @@
                     <span class="section-kicker">Community proof</span>
                     <h2>Built with editors. <span>Proven in real workflows.</span></h2>
                 </div>
-                <p>Honest feedback and community videos from editors using LuckyTools in real projects.</p>
+                <p>Feedback and videos from editors who have worked with LuckyTools since the first version.</p>
             </div>
 
             <div class="community-proof-layout">
@@ -1401,7 +1440,7 @@
                 <aside class="community-videos-panel" aria-labelledby="community-videos-title">
                     <div class="community-luckysuite-promo">
                         <article class="template-card plugin-product-card community-product-card">
-                            <a class="plugin-cover-trigger" href="luckysuite.html" aria-label="Open the complete LuckySuite product page">
+                            <a class="plugin-cover-trigger" href="luckysuite.html" aria-label="Open the LuckyTools 2 product page">
                                 <img src="assets/images/LuckySuitev1.png" alt="LuckyTools Suite Plugin Cover">
                                 <span class="plugin-click-hint" aria-hidden="true">
                                     <i class="fas fa-hand-pointer"></i>
@@ -1411,7 +1450,7 @@
                             <div class="template-card-footer plugin-card-footer">
                                 <div class="template-name">
                                     <span>Premiere Pro Plugin Suite</span>
-                                    <h4>LuckySuite</h4>
+                                    <h4>LuckyTools 2</h4>
                                 </div>
                                 <button class="plugin-buy-btn" type="button" data-purchase-trigger>
                                     <i class="fas fa-shopping-cart" aria-hidden="true"></i>
@@ -1523,7 +1562,7 @@
             <div id="plugins-section">
                 <div id="plugin-cover-container">
                     <article class="template-card plugin-product-card">
-                        <a class="plugin-cover-trigger" href="luckysuite.html" aria-label="Open the complete LuckySuite product page">
+                        <a class="plugin-cover-trigger" href="luckysuite.html" aria-label="Open the LuckyTools 2 product page">
                             <img src="assets/images/LuckySuitev1.png" alt="LuckyTools Suite Plugin Cover">
                             <span class="plugin-click-hint" aria-hidden="true">
                                 <i class="fas fa-hand-pointer"></i>
@@ -1533,7 +1572,7 @@
                         <div class="template-card-footer plugin-card-footer">
                             <div class="template-name">
                                 <span>Premiere Pro Plugin Suite</span>
-                                <h4>LuckySuite</h4>
+                                <h4>LuckyTools 2</h4>
                             </div>
                             <button class="plugin-buy-btn" type="button" data-purchase-trigger>
                                 <i class="fas fa-shopping-cart" aria-hidden="true"></i>
@@ -2668,14 +2707,13 @@
                 
                 <div class="payment-methods" aria-label="Payment methods">
                     <div class="payment-brands">
-                        <span class="payment-brand payment-paypal">PayPal</span>
                         <span class="payment-brand payment-visa">VISA</span>
                         <span class="payment-brand payment-mastercard">Mastercard</span>
                         <span class="payment-brand payment-apple">Apple Pay</span>
                         <span class="payment-brand payment-google">Google Pay</span>
                         <span class="payment-more">Cards and local methods</span>
                     </div>
-                    <p class="payment-methods-copy"><strong>Payment options at checkout</strong>Processed by Lemon Squeezy, our merchant of record. LuckyTools is independent; this page is not operated by Lemon Squeezy. Wallets and local methods vary by browser, device and location. <a href="https://docs.lemonsqueezy.com/help/checkout/payment-methods" target="_blank" rel="noopener">Details</a></p>
+                    <p class="payment-methods-copy"><strong>Payment options at checkout</strong>Processed by Polar, our merchant of record. LuckyTools is independent; this page is not operated by Polar. Wallets and local methods vary by browser, device and location.</p>
                 </div>
 
                 <div class="copyright-text">
@@ -2815,140 +2853,6 @@
                 }, 400); // Matches CSS transition duration
             }, 3000); // Rotation interval
         }
-
-        // Click-to-copy for discount code
-        const discountBox = document.getElementById('discountBox');
-        if (discountBox) {
-            discountBox.addEventListener('click', () => {
-                const code = document.getElementById('promoCode').innerText;
-                navigator.clipboard.writeText(code).then(() => {
-                    const originalText = discountBox.innerHTML;
-                    discountBox.classList.add('copied');
-                    discountBox.innerHTML = '<i class="fas fa-check"></i> ' + code + ' Copied!';
-                    setTimeout(() => {
-                        discountBox.classList.remove('copied');
-                        discountBox.innerHTML = originalText;
-                    }, 2000);
-                });
-            });
-        }
-
-        const minimalDealCopy = document.getElementById('minimalDealCopy');
-        if (minimalDealCopy) {
-            let copyFeedbackTimeout;
-            minimalDealCopy.addEventListener('click', async () => {
-                const label = document.getElementById('minimalDealCopyLabel');
-                const status = document.getElementById('minimalDealCopyStatus');
-                clearTimeout(copyFeedbackTimeout);
-                try {
-                    await navigator.clipboard.writeText('LUCKYFRIDAY');
-                    label.textContent = 'Copied!';
-                    status.textContent = 'Code copied. Paste it at checkout for $69.99.';
-                    minimalDealCopy.classList.add('is-copied');
-                } catch {
-                    label.textContent = 'Copy code';
-                    status.textContent = 'Enter LUCKYFRIDAY at checkout for $69.99.';
-                    minimalDealCopy.classList.remove('is-copied');
-                }
-                copyFeedbackTimeout = setTimeout(() => {
-                    label.textContent = 'Copy code';
-                    status.textContent = 'Apply at checkout to unlock the $69.99 price.';
-                    minimalDealCopy.classList.remove('is-copied');
-                }, 2500);
-            });
-        }
-
-        // --- BLACK FRIDAY TIMER (expires at the end of December 3, Mexico City time) ---
-        const limitedTimeDeal = {
-            enabled: false,
-            endDate: '2026-12-04T00:00:00-06:00'
-        };
-
-        function hideLimitedTimeDeal() {
-            const minimalDealNotice = document.getElementById('minimalDealNotice');
-            if (minimalDealNotice) minimalDealNotice.hidden = true;
-            const dealBadge = document.getElementById('dealBadge');
-            const originalPrice = document.getElementById('dealOriginalPrice');
-            const currentPrice = document.getElementById('dealCurrentPrice');
-            const discountBox = document.getElementById('discountBox');
-            const minimalPriceBox = document.getElementById('minimalDealPriceBox');
-            const minimalDealLabel = document.getElementById('minimalDealLabel');
-            const minimalOriginalPrice = document.getElementById('minimalDealOriginalPrice');
-            const minimalCurrentPrice = document.getElementById('minimalDealCurrentPrice');
-
-            if (dealBadge) dealBadge.hidden = true;
-            if (originalPrice) originalPrice.hidden = true;
-            if (discountBox) discountBox.hidden = true;
-            if (currentPrice) currentPrice.textContent = currentPrice.dataset.regularPrice || '$70';
-            if (minimalDealLabel) minimalDealLabel.hidden = true;
-            if (minimalOriginalPrice) minimalOriginalPrice.hidden = true;
-            if (minimalCurrentPrice) minimalCurrentPrice.textContent = minimalCurrentPrice.dataset.regularPrice || '$70';
-            if (minimalPriceBox) minimalPriceBox.setAttribute('aria-label', 'Regular price: 70 US dollars');
-        }
-
-        function showLimitedTimeDeal() {
-            const minimalDealNotice = document.getElementById('minimalDealNotice');
-            if (minimalDealNotice) minimalDealNotice.hidden = false;
-            const dealBadge = document.getElementById('dealBadge');
-            const originalPrice = document.getElementById('dealOriginalPrice');
-            const currentPrice = document.getElementById('dealCurrentPrice');
-            const discountBox = document.getElementById('discountBox');
-            const minimalPriceBox = document.getElementById('minimalDealPriceBox');
-            const minimalDealLabel = document.getElementById('minimalDealLabel');
-            const minimalOriginalPrice = document.getElementById('minimalDealOriginalPrice');
-            const minimalCurrentPrice = document.getElementById('minimalDealCurrentPrice');
-
-            if (dealBadge) dealBadge.hidden = false;
-            if (originalPrice) originalPrice.hidden = false;
-            if (discountBox) discountBox.hidden = false;
-            if (currentPrice) currentPrice.textContent = currentPrice.dataset.dealPrice || '$69.99';
-            if (minimalDealLabel) minimalDealLabel.hidden = false;
-            if (minimalOriginalPrice) minimalOriginalPrice.hidden = false;
-            if (minimalCurrentPrice) minimalCurrentPrice.textContent = minimalCurrentPrice.dataset.dealPrice || '$69.99';
-            if (minimalPriceBox) minimalPriceBox.setAttribute('aria-label', 'Black Friday offer: 69.99 US dollars with code LUCKYFRIDAY, previously 70 US dollars');
-        }
-
-        function updateDealTimer() {
-            const timerElement = document.getElementById('dealTimer');
-            const minimalTimerElement = document.getElementById('minimalDealTimer');
-            if (!limitedTimeDeal.enabled) {
-                hideLimitedTimeDeal();
-                return false;
-            }
-
-            const endTime = new Date(limitedTimeDeal.endDate).getTime();
-            const remainingMs = endTime - Date.now();
-
-            if (!Number.isFinite(endTime) || remainingMs <= 0) {
-                hideLimitedTimeDeal();
-                return false;
-            }
-
-            showLimitedTimeDeal();
-
-            const days = Math.floor(remainingMs / (24 * 60 * 60 * 1000));
-            const hours = Math.floor((remainingMs % (24 * 60 * 60 * 1000)) / (60 * 60 * 1000));
-            const minutes = Math.floor((remainingMs % (60 * 60 * 1000)) / (60 * 1000));
-            const seconds = Math.floor((remainingMs % (60 * 1000)) / 1000);
-
-            const countdown = `${days}d ${hours.toString().padStart(2, '0')}h ${minutes.toString().padStart(2, '0')}m ${seconds.toString().padStart(2, '0')}s`;
-            if (timerElement) timerElement.textContent = countdown;
-            if (minimalTimerElement) {
-                minimalTimerElement.setAttribute('aria-label', `${days} days, ${hours} hours, ${minutes} minutes, ${seconds} seconds remaining`);
-                for (const [id, value] of [['minimalDealDays', days], ['minimalDealHours', hours], ['minimalDealMinutes', minutes], ['minimalDealSeconds', seconds]]) {
-                    const unit = document.getElementById(id);
-                    if (unit) unit.textContent = String(value).padStart(2, '0');
-                }
-            }
-            return true;
-        }
-        
-        if (updateDealTimer()) {
-            const dealTimerInterval = setInterval(() => {
-                if (!updateDealTimer()) clearInterval(dealTimerInterval);
-            }, 1000);
-        }
-
 
         // --- YOUTUBE MOBILE RESOLUTION DETECTOR ---
         (function() {
@@ -3092,21 +2996,22 @@
             <div class="req-modal-header">
                 <span class="req-modal-alert" aria-hidden="true">!</span>
                 <div class="req-modal-heading">
-                    <h3 id="requirementsTitle">Before purchasing LuckyTools</h3>
+                    <h3 id="requirementsTitle">Before purchasing LuckyTools 2</h3>
                     <p>Please confirm that your setup meets these requirements.</p>
                 </div>
             </div>
             <div class="req-modal-body">
                 <ul class="req-modal-list">
                     <li><strong>Adobe Premiere Pro 2026 (v26+) is required.</strong></li>
+                    <li><strong>Presets that keep their name and real curve, with no added keyframes, need Premiere Pro 2027 (v27) or later.</strong> In Premiere Pro 2026 the movement is recreated by adding keyframes, as in LuckyTools 1.</li>
                     <li><strong>Windows only.</strong> LuckyTools is not currently available for macOS.</li>
-                    <li><strong>Your purchase includes 1 full year of updates</strong>, keeping your tools fresh at the start of every new year. After this period, you will no longer receive new updates<span data-license-summary>... <button class="req-inline-link" type="button" data-license-more>Read more</button></span><span data-license-details hidden>, but you can still continue using the final version released during your 1-year period without any issues for as long as you want. You can always add another year at a reduced price compared to your initial purchase, subject to the current pricing on our website. <a href="licenses.html">More info</a>.</span></li>
+                    <li><strong>Your license is permanent for LuckyTools 2</strong>, the version you are buying. Future versions may be sold separately. <a href="licenses.html">More info</a>.</li>
                     <li><strong>Premiere Pro language must be English or Spanish.</strong></li>
                 </ul>
             </div>
             <div class="req-modal-footer">
                 <button class="req-btn-cancel" id="cancelPurchase" type="button">Cancel</button>
-                <a class="req-btn-confirm" id="proceedPurchase" href="https://luckytpr.lemonsqueezy.com/checkout/buy/10dc8a74-bb2e-49f5-bf88-4897ba0bfe36">
+                <a class="req-btn-confirm" id="proceedPurchase" href="#">
                     Proceed to checkout <span aria-hidden="true">→</span>
                 </a>
             </div>

@@ -21,7 +21,8 @@
 
 .req-modal-content {
     width: min(100%, 610px);
-    overflow: hidden;
+    max-height: 100%;
+    overflow-y: auto;
     color: #111;
     background: #fff;
     border: 0;

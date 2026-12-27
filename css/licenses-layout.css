@@ -71,3 +71,113 @@
         font-size: clamp(46px, 15vw, 62px);
     }
 }
+
+/* El icono, dentro de su recuadro. */
+.interior-licenses .license-icon {
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+}
+
+/* En móvil la tarjeta heredaba un fondo oscuro y los títulos no se leían. */
+@media (max-width: 768px) {
+    .interior-licenses .licensing-grid .license-card {
+        background: #fff !important;
+    }
+}
+
+/* Pasos para encontrar la licencia en Polar, con sus capturas. */
+.interior-licenses .license-info-grid { align-items: start; }
+
+.license-steps {
+    display: grid;
+    gap: 22px;
+    margin: 34px 0 36px;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.license-steps li {
+    position: relative;
+    padding-left: 54px;
+    counter-increment: step;
+}
+
+.license-steps li::before {
+    content: counter(step);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #ff9d00;
+    color: #111;
+    font: 700 17px/1 'Outfit', sans-serif;
+}
+
+.license-steps strong {
+    display: block;
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.license-steps span {
+    display: block;
+    margin-top: 4px;
+    color: #b4b4b4;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.license-steps a,
+.interior-licenses .license-info-copy .license-note a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: #ff9d00;
+    text-underline-offset: 4px;
+}
+
+.interior-licenses .license-info-copy .license-note {
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.license-note strong { color: #fff; }
+
+.license-shots {
+    display: grid;
+    gap: 30px;
+    width: 100%;
+    max-width: 640px;
+    justify-self: end;
+}
+
+.license-shots figure { margin: 0; }
+
+.license-shots img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #2c2c2c;
+    border-radius: 14px;
+}
+
+.license-shots figcaption {
+    margin-top: 12px;
+    color: #b4b4b4;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.license-shots b { color: #fff; }
+
+@media (max-width: 1120px) {
+    .license-shots { max-width: 720px; justify-self: start; }
+}

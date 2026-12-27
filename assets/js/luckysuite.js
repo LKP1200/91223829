@@ -14,7 +14,15 @@
         if (previousVideo) previousVideo.pause();
 
         stage.replaceChildren();
-        if (kind === 'video') {
+        stage.classList.toggle('is-wheel', kind === 'wheel');
+        if (kind === 'wheel') {
+            stage.classList.remove('is-video');
+            stage.style.removeProperty('--media-ratio');
+            stage.style.aspectRatio = '4 / 3';
+            const wheel = document.createElement('div');
+            stage.appendChild(wheel);
+            window.LuckyWheel.mount(wheel);
+        } else if (kind === 'video') {
             stage.classList.add('is-video');
             const video = document.createElement('video');
             video.src = source;

@@ -94,3 +94,5 @@
     .payment-brands { gap: 8px 13px; }
     .payment-more { width: 100%; }
 }
+
+.payment-methods + .copyright-text { margin-top: 20px; }
