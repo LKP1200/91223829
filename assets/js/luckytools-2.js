@@ -61,6 +61,31 @@ window.LuckyWheel = (function () {
             new IntersectionObserver(([entry]) => gift.classList.toggle('is-playing', entry.isIntersecting), { threshold: .4 }).observe(gift);
         }
 
+        // Texto, contador y temporizador: se mueven solo mientras se ven.
+        const stage = document.querySelector('.lt2-demos');
+        if (stage && !still) {
+            const counter = stage.querySelector('[data-demo-counter]');
+            const timer = stage.querySelector('[data-demo-timer]');
+            let tick = 0;
+            let since = 0;
+            const run = time => {
+                const past = Math.max(time - since, 0);
+                // Cuenta durante 3,4 s y se queda quieto en el total antes de repetir.
+                const part = Math.min((past % 5000) / 3400, 1);
+                counter.textContent = Math.round(10000 * (1 - Math.pow(1 - part, 3))).toLocaleString('en-US');
+                timer.textContent = '00:' + ((10000 - past % 10000) / 1000).toFixed(2).padStart(5, '0');
+                tick = requestAnimationFrame(run);
+            };
+            new IntersectionObserver(([entry]) => {
+                cancelAnimationFrame(tick);
+                stage.classList.toggle('is-playing', entry.isIntersecting);
+                if (entry.isIntersecting) {
+                    since = performance.now();
+                    tick = requestAnimationFrame(run);
+                }
+            }, { threshold: .1 }).observe(stage);
+        }
+
         // El cabezal recorre la misma curva Bézier que se ve dibujada, y el cuadro la sigue.
         const demo = document.querySelector('[data-demo-curve]');
         if (!demo) return;

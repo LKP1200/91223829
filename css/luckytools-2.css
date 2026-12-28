@@ -216,6 +216,18 @@
     40%, 78% { opacity: 1; transform: translateY(-74px); }
     90%, 100% { opacity: 0; transform: translateY(-82px); }
 }
+.lt2-demos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; margin-bottom: 76px; }
+.lt2-demos .lt2-screen { font: 700 clamp(34px, 3.8vw, 54px)/1 Arial, sans-serif; white-space: nowrap; }
+.demo-text { color: #ffbc00; text-shadow: 0 0 22px rgba(139, 92, 246, .95), 0 0 6px rgba(139, 92, 246, .8); }
+.demo-text span { display: inline-block; }
+.is-playing .demo-text span { animation: lt2-letter 5s cubic-bezier(.2, 1.3, .4, 1) calc(var(--i) * 70ms) infinite backwards; }
+@keyframes lt2-letter {
+    0% { opacity: 0; transform: translateY(70%) scale(.6); }
+    12%, 82% { opacity: 1; transform: none; }
+    92%, 100% { opacity: 0; transform: translateY(-50%); }
+}
+.demo-counter { color: #34c759; font-variant-numeric: tabular-nums; }
+.demo-timer { color: #fff; -webkit-text-stroke: 7px #000; paint-order: stroke fill; font-variant-numeric: tabular-nums; }
 .lt2-feature {
     display: grid;
     grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
@@ -280,7 +292,8 @@
 @media (max-width: 900px) {
     .lt2-hero { grid-template-columns: minmax(0, 1fr); padding-top: 62px; }
     .lucky-wheel { width: min(100%, 380px); }
-    .lt2-feature, .lt2-feature-flip, .lt2-more { grid-template-columns: minmax(0, 1fr); }
+    .lt2-demos, .lt2-feature, .lt2-feature-flip, .lt2-more { grid-template-columns: minmax(0, 1fr); }
+    .lt2-demos .lt2-screen { font-size: clamp(38px, 12vw, 64px); }
     .lt2-feature-flip .lt2-screen { order: 0; }
 }
 @media (max-width: 560px) {
@@ -288,7 +301,7 @@
     .wheel-slot, .wheel-search { font-size: 3.4cqw; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .lt2-lights::after, .is-playing .gift-lid, .is-playing .gift-sparks { animation: none; }
+    .lt2-lights::after, .is-playing .demo-text span, .is-playing .gift-lid, .is-playing .gift-sparks { animation: none; }
 }
 
 /* ---------- LuckyTools 1, de dónde viene ---------- */
