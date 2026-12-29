@@ -58,3 +58,8 @@
 @keyframes sm-letter { from { transform: translateY(110%); } }
 
 @media (max-width: 900px) { .sm-alt { grid-template-columns: minmax(0, 1fr); padding-block: 56px; } }
+
+/* Hero badge: same shape as the Busco Editor one, in SmoothMotion blue. */
+.hero-ally-smooth { border-color: rgba(91, 140, 255, .35) !important; color: #b9ccff !important; background: rgba(91, 140, 255, .1) !important; }
+.hero-ally-smooth:hover { border-color: rgba(91, 140, 255, .6) !important; color: #dbe5ff !important; background: rgba(91, 140, 255, .18) !important; }
+.hero-ally-smooth img { border: 0; border-radius: 6px; }
