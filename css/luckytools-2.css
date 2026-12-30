@@ -370,3 +370,19 @@
 }
 
 .lt2-version-note strong { color: #111; font-weight: 700; }
+
+/* The credit for real curves in Premiere Pro 2027. */
+.lt2-new .lt2-first {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px clamp(32px, 5vw, 76px);
+    margin: 76px 0;
+    padding: clamp(28px, 4vw, 52px);
+    border-radius: 18px;
+    background: #ff9d00;
+}
+.lt2-new .lt2-first h2 { margin: 0; font-size: clamp(1.9rem, 3.4vw, 2.9rem); }
+.lt2-new .lt2-first p { color: #2b1b00; font-size: 17px; }
+.lt2-new .lt2-first .lt2-first-note { margin-top: 14px; font-size: 14px; }
+@media (max-width: 900px) { .lt2-new .lt2-first { grid-template-columns: minmax(0, 1fr); margin: 56px 0; } }
