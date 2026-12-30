@@ -386,3 +386,11 @@
 .lt2-new .lt2-first p { color: #2b1b00; font-size: 17px; }
 .lt2-new .lt2-first .lt2-first-note { margin-top: 14px; font-size: 14px; }
 @media (max-width: 900px) { .lt2-new .lt2-first { grid-template-columns: minmax(0, 1fr); margin: 56px 0; } }
+
+/* Boton "View details" sobre la rueda de la portada */
+.lt2-wheel-wrap { position: relative; min-width: 0; }
+.lt2-details { position: absolute; top: 0; right: 0; z-index: 3; display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; border: 1px solid rgba(255, 173, 66, .6); border-radius: 999px; background: #0b0b0b; color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; transition: background .2s ease, color .2s ease; }
+.lt2-details i { color: #ff9d00; }
+.lt2-details:hover, .lt2-details:focus-visible { background: #ff9d00; color: #111; }
+.lt2-details:hover i, .lt2-details:focus-visible i { color: #111; }
+@media (max-width: 900px) { .lt2-details { position: static; width: max-content; margin: 0 auto 18px; } .lt2-wheel-wrap { display: grid; justify-items: center; } }

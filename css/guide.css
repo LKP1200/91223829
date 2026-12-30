@@ -1157,3 +1157,12 @@ body.interior-guide .quick-start-title span { color: #a0a0a8; }
 
 /* El menú heredaba la transparencia y el margen de los enlaces del encabezado. */
 body.interior-guide .guide-toc a { margin-left: 0; opacity: 1; }
+
+/* En pantallas medianas el menú baja de línea en vez de cortarse. */
+@media (min-width: 721px) and (max-width: 980px) {
+    .guide-manual-surface .guide-toc { overflow: visible; }
+    .guide-manual-surface .guide-toc nav { display: flex; flex-wrap: wrap; min-width: 0; }
+}
+/* Al entrar con un enlace directo, el menú no tapa el título. */
+@media (max-width: 980px) { .guide-module { scroll-margin-top: 198px; } }
+@media (max-width: 720px) { .guide-module { scroll-margin-top: 150px; } }

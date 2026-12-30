@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Everything included in LuckyTools 2 for Premiere Pro 2026 and later: search, zoom, cuts, curves, notes and more.">
+    <meta name="description" content="Everything included in LuckyTools 2 for Premiere Pro 2026 and later: radial menu, search, animated text, counters, timers, zoom, cuts, curves, notes and more.">
     <title>LuckyTools 2 | Every tool included</title>
     <link rel="icon" type="image/png" href="assets/images/favicon.png?v=7">
     <link rel="stylesheet" href="css/style.css?v=104">
-    <link rel="stylesheet" href="css/luckysuite.css?v=7">
+    <link rel="stylesheet" href="css/luckysuite.css?v=8">
     <link rel="stylesheet" href="css/purchase-modal.css?v=3">
     <link rel="stylesheet" href="css/payment-methods.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/footer-unified.css?v=2">
-    <link rel="stylesheet" href="css/luckytools-2.css?v=8">
+    <link rel="stylesheet" href="css/luckytools-2.css?v=10">
     <script src="assets/js/holiday-offer.js?v=7"></script>
     <script src="assets/js/luckytools-2.js?v=5"></script>
     <script type="application/ld+json">
@@ -31,6 +31,7 @@
         </a>
 
         <nav class="suite-nav" id="suiteNav" aria-label="Main navigation">
+            <a href="luckysuite.html" aria-current="page">Details</a>
             <a href="about.html">About</a>
             <a href="community-reviews.html">Reviews</a>
             <a href="releases.html">Updates</a>
@@ -48,64 +49,76 @@
         <section class="suite-hero" aria-labelledby="suite-title">
             <div class="suite-hero-grid">
                 <div class="suite-gallery" aria-label="LuckyTools 2 gallery">
-                    <div class="suite-media-stage is-wheel" id="suiteMediaStage" aria-live="polite">
-                        <div data-lucky-wheel></div>
-                        <script>LuckyOffer.render(); document.querySelectorAll("[data-lucky-wheel]").forEach(LuckyWheel.mount);</script>
+                    <div class="suite-media-stage" id="suiteMediaStage" aria-live="polite">
+                        <img src="assets/images/tools/luckysearch.jpg" alt="LuckySearch radial menu open over a Premiere Pro timeline" width="1200" height="900">
                     </div>
+                    <script>LuckyOffer.render();</script>
+                    <p class="suite-gallery-hint" id="suiteMediaNote"><b>LuckySearch.</b> Press your shortcut and the radial menu opens at your cursor, with your favorite actions one click away.</p>
 
-                    <div class="suite-thumbnails" role="list" aria-label="Choose a demonstration">
-                        <button class="suite-thumb suite-thumb-logo is-active" type="button" data-kind="wheel" data-alt="Round menu" aria-pressed="true">
-                            <img src="assets/images/logo-demo.png" alt="">
-                            <span>Menu</span>
+                    <div class="suite-thumbnails" role="group" aria-label="Choose a tool">
+                        <button class="suite-thumb is-active" type="button" data-kind="image" data-src="assets/images/tools/luckysearch.jpg" data-alt="LuckySearch radial menu open over a Premiere Pro timeline" data-note="&lt;b&gt;LuckySearch.&lt;/b&gt; Press your shortcut and the radial menu opens at your cursor, with your favorite actions one click away." aria-pressed="true">
+                            <img src="assets/images/tools/luckysearch-thumb.jpg" alt="" width="240" height="180">
+                            <span>LuckySearch</span>
                         </button>
-                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/LuckySuitev1.png" data-alt="LuckySuite box, from LuckyTools 1" aria-pressed="false">
-                            <img src="assets/images/LuckySuitev1.png" alt="">
-                            <span>Version 1</span>
-                        </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckysearch.mp4" data-alt="LuckySearch demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckysearch.mp4#t=0.2" type="video/mp4"></video>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/search.jpg" data-alt="LuckySearch finding presets by name" data-note="&lt;b&gt;Search.&lt;/b&gt; Start typing on the wheel to find any effect, transition, preset or tool." aria-pressed="false">
+                            <img src="assets/images/tools/search-thumb.jpg" alt="" width="240" height="180">
                             <span>Search</span>
                         </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckyshortcuts.mp4" data-alt="LuckyShortcuts demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckyshortcuts.mp4#t=0.2" type="video/mp4"></video>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/search-files.jpg" data-alt="File search with thumbnails" data-note="&lt;b&gt;Search Files.&lt;/b&gt; Find video, images and sounds on your PC, and add them to the timeline with a click." aria-pressed="false">
+                            <img src="assets/images/tools/search-files-thumb.jpg" alt="" width="240" height="180">
+                            <span>Files</span>
+                        </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/shortcuts.jpg" data-alt="LuckyShortcuts list of actions" data-note="&lt;b&gt;LuckyShortcuts.&lt;/b&gt; Give any action its own key." aria-pressed="false">
+                            <img src="assets/images/tools/shortcuts-thumb.jpg" alt="" width="240" height="180">
                             <span>Shortcuts</span>
                         </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckyorganize.mp4" data-alt="LuckyOrganize demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckyorganize.mp4#t=0.2" type="video/mp4"></video>
-                            <span>Organize</span>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckytext.jpg" data-alt="LuckyText with a gold 3D title" data-note="&lt;b&gt;LuckyText.&lt;/b&gt; Animated titles in 2D or 3D, with 14 3D styles from gold to ice." aria-pressed="false">
+                            <img src="assets/images/tools/luckytext-thumb.jpg" alt="" width="240" height="180">
+                            <span>Text</span>
                         </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckyzoom.mp4" data-alt="LuckyZoom demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckyzoom.mp4#t=0.2" type="video/mp4"></video>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckycounter.jpg" data-alt="LuckyCounter counting up to 1,000 dollars" data-note="&lt;b&gt;LuckyCounter.&lt;/b&gt; Numbers that count up or down for views, money or percentages." aria-pressed="false">
+                            <img src="assets/images/tools/luckycounter-thumb.jpg" alt="" width="240" height="180">
+                            <span>Counter</span>
+                        </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckytimer.jpg" data-alt="LuckyTimer with a one hour countdown" data-note="&lt;b&gt;LuckyTimer.&lt;/b&gt; Countdowns and stopwatches of up to one hour." aria-pressed="false">
+                            <img src="assets/images/tools/luckytimer-thumb.jpg" alt="" width="240" height="180">
+                            <span>Timer</span>
+                        </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckyzoom.jpg" data-alt="LuckyZoom with two frames drawn over the image" data-note="&lt;b&gt;LuckyZoom.&lt;/b&gt; Draw where the camera starts and where it ends." aria-pressed="false">
+                            <img src="assets/images/tools/luckyzoom-thumb.jpg" alt="" width="240" height="180">
                             <span>Zoom</span>
                         </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckycut.mp4" data-alt="LuckyCut demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckycut.mp4#t=0.2" type="video/mp4"></video>
-                            <span>Cut</span>
-                        </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckypod.mp4" data-alt="LuckyPod demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckypod.mp4#t=0.2" type="video/mp4"></video>
-                            <span>Pod</span>
-                        </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckynotes.mp4" data-alt="LuckyNotes demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckynotes.mp4#t=0.2" type="video/mp4"></video>
-                            <span>Notes</span>
-                        </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckycurves.mp4" data-alt="LuckyCurves demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckycurves.mp4#t=0.2" type="video/mp4"></video>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckycurves.jpg" data-alt="LuckyCurves graph and curve library" data-note="&lt;b&gt;LuckyCurves.&lt;/b&gt; Shape the movement between two keyframes." aria-pressed="false">
+                            <img src="assets/images/tools/luckycurves-thumb.jpg" alt="" width="240" height="180">
                             <span>Curves</span>
                         </button>
-                        <button class="suite-thumb" type="button" data-kind="video" data-src="assets/videos/luckyanchor.mp4" data-alt="LuckyAnchor demonstration" aria-pressed="false">
-                            <video muted playsinline preload="metadata"><source src="assets/videos/luckyanchor.mp4#t=0.2" type="video/mp4"></video>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckyanchor.jpg" data-alt="LuckyAnchor 25-point grid" data-note="&lt;b&gt;LuckyAnchor.&lt;/b&gt; Move the anchor point without moving the image." aria-pressed="false">
+                            <img src="assets/images/tools/luckyanchor-thumb.jpg" alt="" width="240" height="180">
                             <span>Anchor</span>
                         </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckycut.jpg" data-alt="LuckyCut showing the silences it will remove" data-note="&lt;b&gt;LuckyCut.&lt;/b&gt; See the silences in red before you remove them." aria-pressed="false">
+                            <img src="assets/images/tools/luckycut-thumb.jpg" alt="" width="240" height="180">
+                            <span>Cut</span>
+                        </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckypod.jpg" data-alt="LuckyPod with microphones and cameras" data-note="&lt;b&gt;LuckyPod.&lt;/b&gt; Switches cameras according to who is speaking." aria-pressed="false">
+                            <img src="assets/images/tools/luckypod-thumb.jpg" alt="" width="240" height="180">
+                            <span>Pod</span>
+                        </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckyorganize.jpg" data-alt="LuckyOrganize with a folder profile" data-note="&lt;b&gt;LuckyOrganize.&lt;/b&gt; Sorts your project into folders and colors." aria-pressed="false">
+                            <img src="assets/images/tools/luckyorganize-thumb.jpg" alt="" width="240" height="180">
+                            <span>Organize</span>
+                        </button>
+                        <button class="suite-thumb" type="button" data-kind="image" data-src="assets/images/tools/luckynotes.jpg" data-alt="LuckyNotes task list" data-note="&lt;b&gt;LuckyNotes.&lt;/b&gt; Notes and tasks for each project, inside Premiere Pro." aria-pressed="false">
+                            <img src="assets/images/tools/luckynotes-thumb.jpg" alt="" width="240" height="180">
+                            <span>Notes</span>
+                        </button>
                     </div>
-                    <p class="suite-gallery-hint">Select a tool to see it at work. These clips were recorded with LuckyTools 1.</p>
                 </div>
 
                 <div class="suite-product-copy">
                     <p class="suite-eyebrow"><span></span> For Premiere Pro 2026 and later</p>
                     <h1 id="suite-title" translate="no">LuckyTools <em>2</em></h1>
-                    <p class="suite-lead">The nine tools you know, now opened from a round menu at your cursor. Your presets keep their name and their real curve, and there are many more surprises to discover.</p>
+                    <p class="suite-lead">Twelve tools, all opened from a round menu at your cursor: the ones you know, plus LuckyText, LuckyCounter and LuckyTimer. Your presets keep their name and their real curve, and there are many more surprises to discover.</p>
 
                     <div class="suite-like-proof" aria-label="12,000 likes">
                         <span class="suite-like-icon" aria-hidden="true">♥</span>
@@ -123,9 +136,9 @@
 
                     <ul class="suite-benefits">
                         <li><b>Premiere Pro 2026 and later</b><span>Compatible with current versions starting with Premiere Pro 2026.</span></li>
-                        <li><b>Instant download</b><span>Start installing your panels immediately after purchase.</span></li>
+                        <li><b>Instant download</b><span>Download the installer right after your purchase and activate it with your key.</span></li>
                         <li><b>Permanent license</b><span>LuckyTools 2 is yours to keep, with no subscription. Future versions may be sold separately.</span></li>
-                        <li><b>Two computers per license</b><span>Use it on your desktop and your laptop. Move it to another PC from your Polar account.</span></li>
+                        <li><b>Two computers per license</b><span>One key works on 2 PCs, for example your desktop and your laptop. You can move it to another PC from your Polar account.</span></li>
                         <li><b>Commercial license</b><span>Use it in personal and client projects.</span></li>
                     </ul>
 
@@ -144,8 +157,8 @@
                 <h2 id="statement-title">The editing ecosystem that <em>keeps</em> up with you.</h2>
                 <p class="suite-statement-copy">Fewer menus, fewer repetitive tasks and more time for creative decisions. Each tool solves a specific part of the job, and they all open from the same menu.</p>
                 <div class="suite-numbers">
-                    <div><strong>9</strong><span>tools, plus surprises</span></div>
-                    <div><strong>1</strong><span>unified installation</span></div>
+                    <div><strong>12</strong><span>tools, plus surprises</span></div>
+                    <div><strong>2</strong><span>computers per license</span></div>
                     <div><strong>2026+</strong><span>Premiere Pro</span></div>
                 </div>
             </div>
@@ -162,21 +175,21 @@
                 <article>
                     <span>01</span>
                     <div class="suite-panel-content">
-                        <div class="suite-panel-summary"><h3>LuckySearch</h3><p>Find and run what you need without leaving your flow.</p></div>
+                        <div class="suite-panel-summary"><h3>LuckySearch</h3><p>The radial menu at your cursor, and a search bar for everything else.</p></div>
                         <div class="suite-panel-specs">
-                            <div><b>Modes</b><strong>Search · favorites · quick actions</strong></div>
-                            <div><b>What it does</b><p>Brings panels, effects, transitions, presets and editing commands into one keyboard-first window.</p></div>
-                            <div><b>Best for</b><p>Replacing menu hunting with one fast, searchable workflow.</p></div>
+                            <div><b>Modes</b><strong>Radial menu · Halo · search</strong></div>
+                            <div><b>What it does</b><p>Opens a wheel at your cursor with the actions you use most. Type on it and it becomes a search bar for panels, effects, transitions, presets and files.</p></div>
+                            <div><b>Best for</b><p>Working without hunting through menus or keeping panels open.</p></div>
                         </div>
                         <details class="suite-panel-details">
                             <summary><span>How LuckySearch works</span><i aria-hidden="true"></i></summary>
                             <div class="suite-panel-deep-grid">
-                                <div><b>Everything in one search</b><p>Find LuckyTools panels, Project, Sequence, Clip and Item actions, effects, transitions, presets, LuckyNotes tasks, LuckyZoom controls, LuckyAnchor positions and LuckyCurves actions.</p></div>
-                                <div><b>Categories that remember</b><p>Results stay grouped in collapsible categories. Open or close a category once and LuckySearch remembers its state for the next search.</p></div>
-                                <div><b>Favorites and recent actions</b><p>Star the tools you repeat. With an empty search, up to ten favorite and recent actions become persistent one-click buttons.</p></div>
-                                <div><b>Clear, complete names</b><p>Recent and favorite effects display their full names without abbreviations. Search in Spanish even when Premiere Pro is configured in English.</p></div>
-                                <div><b>Fast keyboard-first control</b><p>Locally indexed results update as you type. Use Up and Down to navigate, Enter to run a result and Escape to leave a submenu or close the search window.</p></div>
-                                <div><b>Curve preview and Quick Paste</b><p>Preview supported motion curves before applying them, or send clipboard content directly to the timeline with Quick Paste.</p></div>
+                                <div><b>The radial menu</b><p>Press your shortcut inside Premiere Pro and the wheel opens where your cursor is. Click an action to run it. Scroll to go to the second page.</p></div>
+                                <div><b>The Halo</b><p>Right-click the center and eight more actions open around the wheel. Do it again to hide them.</p></div>
+                                <div><b>Your own wheel</b><p>Open Radial Menu in LuckyTools and choose which action goes in each place. Drag them to swap places.</p></div>
+                                <div><b>Search everything</b><p>Start typing on the wheel to find effects, transitions, presets, tools and editing actions. Pick one with the arrow keys and press Enter. English and Spanish names both work.</p></div>
+                                <div><b>Search your files</b><p>Find video, images, audio, projects and folders on your PC with thumbnails and a preview. Click to add one to the timeline, or drag it wherever you need it.</p></div>
+                                <div><b>Paste</b><p>Copy an image anywhere and paste it straight into your timeline.</p></div>
                             </div>
                             <p class="suite-panel-caveat"><strong>New in LuckyTools 2:</strong> presets arrive with their own name, their real curve and no added keyframes. In LuckyTools 1 those curves could be lost and needed manual easing. This needs Premiere Pro 2027 or later. In Premiere Pro 2026, the movement is recreated by adding keyframes.</p>
                         </details>
@@ -185,21 +198,21 @@
                 <article>
                     <span>02</span>
                     <div class="suite-panel-content">
-                        <div class="suite-panel-summary"><h3>LuckyShortcuts</h3><p>Turn repetitive actions into direct buttons and shortcuts.</p></div>
+                        <div class="suite-panel-summary"><h3>LuckyShortcuts</h3><p>Give any action its own key.</p></div>
                         <div class="suite-panel-specs">
                             <div><b>Mode</b><strong>One action per shortcut</strong></div>
-                            <div><b>What it does</b><p>Maps panels, tools, effects, transitions, presets and editing actions directly to keys or buttons.</p></div>
-                            <div><b>Best for</b><p>Eliminating repeated clicks and building a dependable personal workspace.</p></div>
+                            <div><b>What it does</b><p>Lists every LuckyTools action, effect, transition and preset, and lets you give each one a keyboard shortcut or a place in the radial menu.</p></div>
+                            <div><b>Best for</b><p>Actions you repeat all day, like nesting a clip or adding an adjustment layer.</p></div>
                         </div>
                         <details class="suite-panel-details">
                             <summary><span>How LuckyShortcuts works</span><i aria-hidden="true"></i></summary>
                             <div class="suite-panel-deep-grid">
-                                <div><b>Direct 1-to-1 mapping</b><p>Assign one Premiere Pro or LuckyTools action to each shortcut. The panel intentionally does not run multi-step macros.</p></div>
-                                <div><b>Complete action library</b><p>Map panels, markers, project and sequence tools, clip actions, adjustment layers, solids, effects, transitions, presets, LuckyZoom, LuckyCurves and all 25 LuckyAnchor positions.</p></div>
-                                <div><b>Conflict-aware setup</b><p>Search for an action, choose a key or key combination and resolve conflicts before saving. The Active filter shows assigned shortcuts only.</p></div>
-                                <div><b>Portable configuration</b><p>Import and export panel shortcuts, action shortcuts and saved transition durations when moving to another computer.</p></div>
+                                <div><b>One key, one action</b><p>Pick an action, press the keys you want and it is saved. Use Ctrl or Alt with another key, or a key from F1 to F24.</p></div>
+                                <div><b>Everything in one list</b><p>Browse by panels, sequence, clip, project, curves, anchor points, effects, transitions and presets, or search for a name.</p></div>
+                                <div><b>Shortcuts and wheel together</b><p>Each row shows its shortcut and its place in the radial menu, so you can change both from the same list.</p></div>
+                                <div><b>See what you already use</b><p>The Shortcuts section shows only the keys you have set. Remove one with a click.</p></div>
                             </div>
-                            <p class="suite-panel-caveat"><strong>Designed for stability:</strong> LuckyShortcuts executes one command per keypress. It is not a macro recorder.</p>
+                            <p class="suite-panel-caveat"><strong>Good to know:</strong> each shortcut runs one action. LuckyShortcuts is not a macro recorder.</p>
                         </details>
                     </div>
                 </article>
@@ -215,9 +228,9 @@
                         <details class="suite-panel-details">
                             <summary><span>How LuckyOrganize works</span><i aria-hidden="true"></i></summary>
                             <div class="suite-panel-deep-grid">
-                                <div><b>Reusable profiles</b><p>Create a different organization profile for each recurring production. Test a new profile in Manual mode, then switch to Automatic when every rule behaves correctly.</p></div>
-                                <div><b>Nested project structure</b><p>Build bins and sub-bins, move through them with breadcrumbs and save the complete structure for the next project.</p></div>
-                                <div><b>Precise sorting rules</b><p>Combine extensions such as mov, wav, png or mogrt with filename text filters, Short SFX or Long Music classifications and Premiere label colors.</p></div>
+                                <div><b>Reusable profiles</b><p>Create a different organization profile for each recurring production. Manual organizes when you press the button. Automatic organizes files as you import them.</p></div>
+                                <div><b>Nested project structure</b><p>Build folders inside folders and give each one a label color. The same structure is ready for your next project.</p></div>
+                                <div><b>Precise sorting rules</b><p>Decide what goes in each folder by file type, by words in the name, or by sound length, so short effects and long music do not mix.</p></div>
                                 <div><b>Safe project management</b><p>LuckyOrganize changes only the organization inside Premiere Pro's Project panel. It does not move, rename, import or delete source files on your drive.</p></div>
                             </div>
                         </details>
@@ -257,12 +270,12 @@
                         <details class="suite-panel-details">
                             <summary><span>How LuckyCut works</span><i aria-hidden="true"></i></summary>
                             <div class="suite-panel-deep-grid">
-                                <div><b>Fast local analysis</b><p>Scan the active sequence, choose the video and audio tracks to process and detect quiet sections through audio levels without cloud processing.</p></div>
-                                <div><b>Editable detection</b><p>Threshold defines what counts as silence, Minimum Silence Duration controls how long it must last, and Padding In and Out preserve the edges of spoken words.</p></div>
-                                <div><b>Preview before processing</b><p>Preview the waveform and detected regions at the playhead. Test loud, quiet and soft-spoken moments before running the full sequence.</p></div>
-                                <div><b>Two processing methods</b><p>Delete Silences shortens the edit with ripple deletion. Enable / Disable keeps the timeline duration and provides a more reversible first pass.</p></div>
+                                <div><b>Fast local analysis</b><p>Choose the audio tracks to listen to and the video tracks to cut. Everything is analyzed on your computer, with no cloud processing.</p></div>
+                                <div><b>Editable detection</b><p>Set how sensitive it is, how long a silence must last, and how much time to keep before and after speech so words are not clipped.</p></div>
+                                <div><b>Preview before processing</b><p>Listen to 15 seconds from the playhead. What will be removed is marked in red on the waveform before anything changes.</p></div>
+                                <div><b>Two processing methods</b><p>Delete Silences removes them, and you choose to close or keep the gaps. Disable Clips only turns those parts off, so you can bring them back.</p></div>
                             </div>
-                            <p class="suite-panel-caveat"><strong>Recommended workflow:</strong> duplicate the sequence first and save profiles for different recording environments.</p>
+                            <p class="suite-panel-caveat"><strong>Safe by default:</strong> LuckyCut works on a copy, and your original sequence is kept as a backup.</p>
                         </details>
                     </div>
                 </article>
@@ -279,11 +292,11 @@
                             <summary><span>How LuckyPod works</span><i aria-hidden="true"></i></summary>
                             <div class="suite-panel-deep-grid">
                                 <div><b>Microphone-to-camera mapping</b><p>Use one isolated audio track per speaker and map each microphone to its matching camera, a combination of cameras or an All Mics wide shot.</p></div>
-                                <div><b>Flexible productions</b><p>Configure between one and ten microphones and camera angles, name each speaker and save the complete setup as a reusable profile.</p></div>
-                                <div><b>Editorial behavior</b><p>Choose Slow, Medium or Fast switching, tune the dB threshold and decide whether linked audio should remain protected or be cut.</p></div>
-                                <div><b>Private local processing</b><p>Audio analysis runs on your computer with no AI service and no uploaded media. The current method creates the pass with Enable / Disable.</p></div>
+                                <div><b>Flexible productions</b><p>Name each speaker, choose who is on every camera and use a wide shot for everyone. LuckyPod reads the tracks of the sequence you have open.</p></div>
+                                <div><b>Editorial behavior</b><p>Choose how often the camera changes and how sensitive the voice detection is, then decide whether to cut only the video or the audio too.</p></div>
+                                <div><b>Private local processing</b><p>Audio analysis runs on your computer, with no AI service and no uploaded media. Preview the shots before creating the edit.</p></div>
                             </div>
-                            <p class="suite-panel-caveat"><strong>Current version:</strong> Multicam Switch is still marked Coming Soon. Review overlaps, reaction shots and wide-angle choices after the automatic pass.</p>
+                            <p class="suite-panel-caveat"><strong>Safe by default:</strong> LuckyPod works on a copy, and your original sequence is kept as a backup. Review reactions and moments when two people speak at once.</p>
                         </details>
                     </div>
                 </article>
@@ -345,9 +358,71 @@
                                 <div><b>Motion and Transform</b><p>Target Premiere Pro's native Motion controls by default or switch to a compatible Transform effect when that is the system driving the animation.</p></div>
                                 <div><b>No visual jump</b><p>LuckyAnchor compensates Position as Anchor Point changes, keeping the element visually in place while changing the origin of scale and rotation.</p></div>
                                 <div><b>Shortcuts and search</b><p>Every Motion and Transform grid position can receive a direct shortcut and can also be launched from LuckySearch.</p></div>
-                                <div><b>Custom pixel offsets</b><p>Fine-tune the chosen position with exact coordinate offsets for specialized layouts and pixel-perfect framing.</p></div>
+                                <div><b>Visible Content</b><p>Place the anchor using only what you can see, ignoring transparent or solid backgrounds. Great for logos and PNG images.</p></div>
                             </div>
                             <p class="suite-panel-caveat"><strong>Best practice:</strong> set the anchor before creating scale or rotation keyframes. If complex animation already exists, review the result after moving it.</p>
+                        </details>
+                    </div>
+                </article>
+                <article>
+                    <span>10</span>
+                    <div class="suite-panel-content">
+                        <div class="suite-panel-summary"><h3>LuckyText</h3><p>Animated titles without leaving Premiere Pro.</p></div>
+                        <div class="suite-panel-specs">
+                            <div><b>Modes</b><strong>2D · 3D</strong></div>
+                            <div><b>What it does</b><p>Write your text and animate it by letter, word or line. Add stroke, glow and shadow, or switch to 3D and pick from 14 3D styles, from gold to ice.</p></div>
+                            <div><b>Best for</b><p>Titles, hooks, captions and intros for YouTube and social videos.</p></div>
+                        </div>
+                        <details class="suite-panel-details">
+                            <summary><span>How LuckyText works</span><i aria-hidden="true"></i></summary>
+                            <div class="suite-panel-deep-grid">
+                                <div><b>Ready-made animations</b><p>Start with one of 20 styles, such as Rise, Pop, Typewriter, Bounce or Elastic, and see it moving before you add it.</p></div>
+                                <div><b>How it comes in and out</b><p>Set the entrance, the exit and a loop separately, and choose whether letters, words, lines or the whole text move.</p></div>
+                                <div><b>3D text</b><p>Turn your text into gold, chrome, glass, neon, lava, ice and more, then change its depth, angle and movement.</p></div>
+                                <div><b>Edit it later</b><p>Select a LuckyText clip in Premiere Pro and bring it back to the panel to change it.</p></div>
+                                <div><b>Your own styles</b><p>Save an animation you like and use it again, or press Surprise Me to try a random one.</p></div>
+                            </div>
+                            <p class="suite-panel-caveat"><strong>Good to know:</strong> flat text is added as an editable graphic. 3D text is added as a transparent video.</p>
+                        </details>
+                    </div>
+                </article>
+                <article>
+                    <span>11</span>
+                    <div class="suite-panel-content">
+                        <div class="suite-panel-summary"><h3>LuckyCounter</h3><p>Numbers that count up or down.</p></div>
+                        <div class="suite-panel-specs">
+                            <div><b>Mode</b><strong>Animated number</strong></div>
+                            <div><b>What it does</b><p>Animates a number from one value to another for views, money or percentages, in your font and colors.</p></div>
+                            <div><b>Best for</b><p>Subscriber counts, prices, results, statistics and before and after comparisons.</p></div>
+                        </div>
+                        <details class="suite-panel-details">
+                            <summary><span>How LuckyCounter works</span><i aria-hidden="true"></i></summary>
+                            <div class="suite-panel-deep-grid">
+                                <div><b>From one number to another</b><p>Write where it starts and where it ends. It can count up or down.</p></div>
+                                <div><b>Before and after the number</b><p>Add a prefix or a suffix, such as $, % or K, with its own size and color.</p></div>
+                                <div><b>Easy to read</b><p>Choose how thousands are separated, how many decimals to show and which side stays still while the number grows.</p></div>
+                                <div><b>Your style</b><p>Use your fonts, colors, stroke, glow and shadow, with the same entrances, exits and loops as LuckyText.</p></div>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+                <article>
+                    <span>12</span>
+                    <div class="suite-panel-content">
+                        <div class="suite-panel-summary"><h3>LuckyTimer</h3><p>Countdowns and stopwatches.</p></div>
+                        <div class="suite-panel-specs">
+                            <div><b>Modes</b><strong>Down · up</strong></div>
+                            <div><b>What it does</b><p>Creates a countdown or a stopwatch of up to one hour, with or without decimals.</p></div>
+                            <div><b>Best for</b><p>Challenges, recipes, workouts, quizzes, streams and tutorials.</p></div>
+                        </div>
+                        <details class="suite-panel-details">
+                            <summary><span>How LuckyTimer works</span><i aria-hidden="true"></i></summary>
+                            <div class="suite-panel-deep-grid">
+                                <div><b>Count down or up</b><p>Write the time, for example 1:30 for a minute and a half, and choose the direction.</p></div>
+                                <div><b>Choose the format</b><p>Show seconds, minutes or hours, with tenths, hundredths or thousandths when you need them.</p></div>
+                                <div><b>Match your video</b><p>Change the font, color, stroke, glow and shadow, and choose how it comes in and leaves.</p></div>
+                                <div><b>Fits your clip</b><p>A long timer is added as a short clip. Stretch it as far as you need, or fit it to the clip you select.</p></div>
+                            </div>
                         </details>
                     </div>
                 </article>
@@ -370,7 +445,7 @@
                 <p class="suite-kicker">Built to get work done</p>
                 <h2 id="proof-title">Edit faster.<br>Get paid sooner.</h2>
             </div>
-            <p>You do not need to learn nine different workflows. LuckyTools 2 keeps the same structure, shortcuts and consistent interface so the tool fades away and your edit keeps moving.</p>
+            <p>You do not need to learn twelve different workflows. LuckyTools 2 keeps the same structure, shortcuts and consistent interface so the tool fades away and your edit keeps moving.</p>
         </section>
 
         <section class="suite-faq-section" aria-labelledby="suite-faq-title">
@@ -399,8 +474,8 @@
                         <p><strong>LuckyTools 2 is the first plugin to put real Bezier curves into Premiere Pro's own keyframes without closing your project.</strong> The curve goes into the keyframe handles, with no added keyframes. It took months of work on curves across the LuckyTools 1 updates. It was introduced in December 2026 and needs Premiere Pro 2027 or later. This is based on our December 2026 review of Premiere Pro curve plugins.</p>
                     </details>
                     <details>
-                        <summary>How does the license work?<i></i></summary>
-                        <p>Each license works on <strong>two computers</strong>. If you change computers or reinstall Windows, use Manage license in LuckyTools to free up the old one from your Polar account.</p>
+                        <summary>How many computers can I use?<i></i></summary>
+                        <p>Each license works on <strong>two computers</strong>, with the same key. If you change computers or reinstall Windows, use Manage license in LuckyTools to free up the old one from your Polar account.</p>
                     </details>
                     <details>
                         <summary>I own LuckyTools 1. Will my license work?<i></i></summary>
@@ -508,7 +583,7 @@
             <p>LuckyTools 2 for Premiere Pro 2026+</p>
             <h2 id="cta-title">Your workflow, finally in one place.</h2>
             <a class="suite-button suite-button-primary" href="#" data-purchase-trigger>Buy now for&nbsp;<span data-offer="price">$80</span></a>
-            <small>Includes all 9 tools, many more surprises, and a permanent commercial license.</small>
+            <small>Includes all 12 tools, many more surprises, and a permanent commercial license for 2 computers.</small>
         </section>
     </main>
 
@@ -581,6 +656,7 @@
                     <li><strong>Presets that keep their name and real curve, with no added keyframes, need Premiere Pro 2027 (v27) or later.</strong> In Premiere Pro 2026 the movement is recreated by adding keyframes, as in LuckyTools 1.</li>
                     <li><strong>Windows only.</strong> LuckyTools is not currently available for macOS.</li>
                     <li><strong>Your license is permanent for LuckyTools 2</strong>, the version you are buying. Future versions may be sold separately. <a href="licenses.html">More info</a>.</li>
+                    <li><strong>Each license works on 2 computers.</strong></li>
                     <li><strong>Premiere Pro language must be English or Spanish.</strong></li>
                 </ul>
             </div>
@@ -593,7 +669,7 @@
         </div>
     </div>
 
-    <script src="assets/js/luckysuite.js?v=2"></script>
+    <script src="assets/js/luckysuite.js?v=3"></script>
     <script src="assets/js/purchase-modal.js?v=1"></script>
 </body>
 </html>

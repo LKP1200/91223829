@@ -1,5 +1,6 @@
 (function () {
     const stage = document.getElementById('suiteMediaStage');
+    const note = document.getElementById('suiteMediaNote');
     const thumbs = Array.from(document.querySelectorAll('.suite-thumb'));
     const menuButton = document.querySelector('.suite-menu');
     const nav = document.getElementById('suiteNav');
@@ -7,9 +8,10 @@
     function setActiveMedia(button) {
         if (!stage || button.classList.contains('is-active')) return;
 
+        if (note && button.dataset.note) note.innerHTML = button.dataset.note;
         const kind = button.dataset.kind;
         const source = button.dataset.src;
-        const description = button.dataset.alt || 'Demostración de LuckySuite';
+        const description = button.dataset.alt || 'LuckyTools 2';
         const previousVideo = stage.querySelector('video');
         if (previousVideo) previousVideo.pause();
 

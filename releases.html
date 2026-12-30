@@ -253,6 +253,10 @@
             height: 100% !important;
             object-fit: contain !important;
         }
+        /* Descarga de la version anterior: secundaria */
+        .release-library-download.release-library-old { background: transparent !important; color: #d6d6d6 !important; border: 1px solid #3a3a3a !important; box-shadow: none !important; }
+        .release-library-download.release-library-old * { color: inherit !important; }
+        .release-note-group li a { color: #ff9d00; text-decoration: underline; }
     </style>
     <link rel="stylesheet" href="assets/css/site-refresh.css?v=14">
     <link rel="stylesheet" href="css/luckytools-2.css?v=8">
@@ -275,6 +279,7 @@
             </a>
         </div>
         <nav>
+            <a href="luckysuite.html">Details</a>
             <a href="about.html">About</a>
             <a href="community-reviews.html">Reviews</a>
             <a href="releases.html" aria-current="page">Updates</a>
@@ -294,6 +299,8 @@
 
     <div class="mobile-nav-overlay" id="mobileNavOverlay">
         <a href="index.html">Home</a>
+        <div class="nav-overlay-divider"></div>
+        <a href="luckysuite.html">Details</a>
         <div class="nav-overlay-divider"></div>
         <a href="about.html">About</a>
         <div class="nav-overlay-divider"></div>
@@ -316,7 +323,7 @@
                     <h1>LuckyTools 2 <span style="color: var(--accent-color);">New version</span></h1>
                     <p>A new generation of LuckyTools, with a round menu at your cursor and many surprises to discover. Every LuckyTools 1 update is still listed below.</p>
                     <div class="release-status-row">
-                        <span class="release-status-pill"><i class="fas fa-circle-check"></i> Latest version: 2.0.0</span>
+                        <span class="release-status-pill"><i class="fas fa-circle-check"></i> Latest version: 2.0.2</span>
                         <span class="release-status-pill"><i class="fab fa-windows"></i> Windows</span>
                         <span class="release-status-pill"><i class="fas fa-video"></i> Premiere Pro 2026+</span>
                     </div>
@@ -328,14 +335,19 @@
                         <a href="https://discord.gg/RTBc93R33X" target="_blank" rel="noopener">Discord server</a>
                         <span>for help.</span>
                     </div>
-                    <a class="release-library-download" href="https://app.lemonsqueezy.com/my-orders/" target="_blank" rel="noopener noreferrer" aria-label="Download LuckyTools 1 from your LemonSqueezy Library (opens in a new tab)">
+                    <a class="release-library-download" href="https://polar.sh/luckytools/portal" target="_blank" rel="noopener noreferrer" aria-label="Download LuckyTools 2 from your Polar purchase (opens in a new tab)">
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                        <span><strong>Download LuckyTools 2</strong><small>From your Polar purchase</small></span>
+                        <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="release-library-download release-library-old" href="https://app.lemonsqueezy.com/my-orders/" target="_blank" rel="noopener noreferrer" aria-label="Download LuckyTools 1 from your LemonSqueezy Library (opens in a new tab)">
                         <i class="fas fa-download" aria-hidden="true"></i>
                         <span><strong>Download LuckyTools 1</strong><small>From your LemonSqueezy Library</small></span>
                         <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
                     </a>
                 </div>
 
-                <div class="release-hero-release-card" role="img" aria-label="LuckyTools version 2.0.0">
+                <div class="release-hero-release-card" role="img" aria-label="LuckyTools version 2.0.2">
                     <div class="release-hero-release-content">
                         <i class="fas fa-clover" aria-hidden="true"></i>
                         <small>New version</small>
@@ -347,6 +359,100 @@
             </section>
 
             <section class="release-timeline" aria-label="Update history">
+                <details class="release-entry release-entry-202" open>
+                    <span class="release-marker" aria-hidden="true"></span>
+                    <summary class="release-entry-header">
+                        <div>
+                            <div class="release-version">
+                                <h2>Version 2.0.2</h2>
+                                <span class="release-badge">Latest version</span>
+                            </div>
+                            <p class="release-subtitle">The radial menu now has two pages, and presets are faster to apply.</p>
+                        </div>
+                    </summary>
+
+                    <div class="release-notes release-notes-expanded">
+                        <div class="release-detail-columns">
+                            <div class="release-detail-column">
+                                <div class="release-note-group">
+                                    <h3><i class="fas fa-circle-notch"></i> The new radial menu</h3>
+                                    <ul>
+                                        <li><strong>Two pages:</strong> eight actions on each one. Change page with the mouse wheel or the dots in the center.</li>
+                                        <li><strong>You choose what goes where:</strong> open Radial Menu in LuckyTools, click a place and pick the action. You can also drag actions to swap them.</li>
+                                        <li><strong>Ready from the start:</strong> your usual wheel stays on page 1. Page 2 brings LuckyCut, LuckyPod, LuckyNotes, LuckyZoom and more.</li>
+                                    </ul>
+                                </div>
+                                <div class="release-note-group">
+                                    <h3><i class="fas fa-bolt"></i> Presets</h3>
+                                    <ul>
+                                        <li><strong>Faster:</strong> they take less time to apply, especially the first one after opening Premiere Pro.</li>
+                                        <li><strong>More faithful:</strong> in Premiere Pro 2027 or later, they keep their name and the same curve Premiere Pro gives them.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="release-detail-column">
+                                <div class="release-note-group">
+                                    <h3><i class="fas fa-star"></i> More improvements</h3>
+                                    <ul>
+                                        <li><strong>LuckyCurves:</strong> Clean removes Squash without touching your keyframes. Elastic and Bounce now start on Out.</li>
+                                        <li><strong>Search bar:</strong> more compact, with a new design.</li>
+                                        <li><strong>What's new:</strong> after updating you see a summary of the changes, with a contact button in case you need help.</li>
+                                    </ul>
+                                </div>
+                                <div class="release-note-group">
+                                    <h3><i class="fas fa-download"></i> How to update</h3>
+                                    <ul>
+                                        <li><strong>Recommended:</strong> open LuckyTools, click <strong>Update 2.0.2</strong> and close Premiere Pro. It installs by itself.</li>
+                                        <li><strong>From 2.0.0, or if you do not see the button:</strong> download LuckyTools-2.0.2-Setup.exe from <a href="https://polar.sh/luckytools/portal" target="_blank" rel="noopener noreferrer">your Polar purchase</a>, close Premiere Pro and run it. You do not need to uninstall the previous version.</li>
+                                        <li>The update is free if you have LuckyTools 2. If you still have LuckyTools 1, uninstall it first.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="release-entry release-entry-201">
+                    <span class="release-marker" aria-hidden="true"></span>
+                    <summary class="release-entry-header">
+                        <div>
+                            <div class="release-version">
+                                <h2>Version 2.0.1</h2>
+                                <span class="release-badge release-badge-muted">Previous update</span>
+                            </div>
+                            <p class="release-subtitle">One-click updates, separate notes for each project and the return of Better Effects.</p>
+                        </div>
+                    </summary>
+
+                    <div class="release-notes release-notes-expanded">
+                        <div class="release-detail-columns">
+                            <div class="release-detail-column">
+                                <div class="release-note-group">
+                                    <h3><i class="fas fa-star"></i> Highlights</h3>
+                                    <ul>
+                                        <li><strong>One-click updates:</strong> when a new version comes out, a button in LuckyTools installs it for you.</li>
+                                        <li><strong>LuckyNotes by project:</strong> each project has its own notes, plus a General space for all of them.</li>
+                                        <li><strong>Better Effects are back:</strong> Transform, Wiggle and the others you know from LuckyTools 1.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="release-detail-column">
+                                <div class="release-note-group">
+                                    <h3><i class="fas fa-wrench"></i> Improvements and fixes</h3>
+                                    <ul>
+                                        <li><strong>Presets are easier to undo:</strong> one Ctrl + Z removes the whole preset.</li>
+                                        <li><strong>Paste:</strong> choose the folder where pasted images are saved.</li>
+                                        <li><strong>Radial menu:</strong> fixed a keyboard problem after opening Premiere Pro.</li>
+                                        <li><strong>Scroll bar:</strong> you can now drag it in LuckyTools settings.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
                 <details class="release-entry release-entry-featured release-entry-latest release-entry-200" open>
                     <span class="release-marker" aria-hidden="true"></span>
                     <summary class="release-entry-header">

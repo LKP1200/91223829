@@ -88,12 +88,22 @@
             module.setAttribute('aria-hidden', active ? 'false' : 'true');
         });
         tocLinks.forEach(function (link) {
-            link.classList.toggle('active', link.getAttribute('href') === '#' + targetId);
+            var active = link.getAttribute('href') === '#' + targetId;
+            link.classList.toggle('active', active);
+            // En celular el menú se desliza: deja a la vista la opción elegida.
+            var menu = link.closest('.guide-toc');
+            if (active && menu && menu.scrollWidth > menu.clientWidth) {
+                menu.scrollLeft += link.getBoundingClientRect().left - menu.getBoundingClientRect().left - 16;
+            }
         });
         if (guideModulesContainer) guideModulesContainer.scrollTop = 0;
         // Scroll window to just above the guide modules area
         if (guideModulesContainer) {
-            var top = guideModulesContainer.getBoundingClientRect().top + window.scrollY - 80;
+            var menuBox = document.querySelector('.guide-toc');
+            var stacked = menuBox && window.matchMedia('(max-width: 980px)').matches;
+            // Con el menú arriba, deja libre su altura para que no tape el título.
+            var space = stacked ? 74 + menuBox.offsetHeight + 16 : 80;
+            var top = guideModulesContainer.getBoundingClientRect().top + window.scrollY - space;
             window.scrollTo({ top: top, behavior: 'smooth' });
         }
         if (history.replaceState) history.replaceState(null, '', '#' + targetId);
