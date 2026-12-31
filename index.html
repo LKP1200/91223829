@@ -778,7 +778,7 @@
     <link rel="stylesheet" href="css/purchase-modal.css?v=3">
     <link rel="stylesheet" href="css/payment-methods.css?v=3">
     <link rel="stylesheet" href="css/footer-unified.css?v=2">
-    <link rel="stylesheet" href="css/luckytools-2.css?v=11">
+    <link rel="stylesheet" href="css/luckytools-2.css?v=12">
     <link rel="stylesheet" href="css/smoothmotion.css?v=3">
     <script src="assets/js/holiday-offer.js?v=7"></script>
     <script src="assets/js/luckytools-2.js?v=5"></script>
@@ -1140,6 +1140,49 @@
             (function () {
                 const video = document.getElementById('lt2IntroVideo');
                 const button = document.querySelector('.lt2-intro-play');
+                const file = video.querySelector('source').getAttribute('src');
+                let requested = false;
+
+                // The host serves videos without byte ranges, so the browser cannot seek in them.
+                // Playback starts right away; the full file is then loaded into memory, where seeking works.
+                function canSeek() {
+                    return video.seekable.length > 0 && video.seekable.end(0) > 0;
+                }
+                function useFullFile(blob) {
+                    const time = video.currentTime;
+                    const paused = video.paused;
+                    const waiting = !button.hidden;
+                    const cover = document.createElement('canvas');
+                    if (video.videoWidth && !waiting) {
+                        cover.width = video.videoWidth;
+                        cover.height = video.videoHeight;
+                        cover.getContext('2d').drawImage(video, 0, 0);
+                        cover.className = 'lt2-intro-cover';
+                        video.after(cover);
+                    }
+                    video.addEventListener('loadedmetadata', function () {
+                        if (!waiting) video.currentTime = time;
+                    }, { once: true });
+                    video.addEventListener('seeked', function () { cover.remove(); }, { once: true });
+                    setTimeout(function () { cover.remove(); }, 1500);
+                    video.src = URL.createObjectURL(blob);
+                    if (!paused) video.play().catch(function () {});
+                }
+                function loadFullFile() {
+                    if (requested || canSeek()) return;
+                    requested = true;
+                    fetch(file, { cache: 'no-store' })
+                        .then(function (response) {
+                            if (!response.ok) throw new Error(response.status);
+                            return response.blob();
+                        })
+                        .then(useFullFile)
+                        .catch(function () { requested = false; });
+                }
+                video.addEventListener('loadedmetadata', loadFullFile);
+                // Safari may refuse to play the file at all without byte ranges.
+                video.querySelector('source').addEventListener('error', loadFullFile);
+
                 button.addEventListener('click', function () {
                     button.hidden = true;
                     video.controls = true;
