@@ -1,30 +1,29 @@
 (() => {
     const still = matchMedia('(prefers-reduced-motion: reduce)');
 
-    // Panel icons travel along the curve to their place, once, when the graph is seen.
-    const curve = document.querySelector('.sm-curve');
-    const icons = [...document.querySelectorAll('.sm-alt-graph image')];
-    if (curve && icons.length) {
-        const total = curve.getTotalLength();
-        const place = (progress) => icons.forEach((icon, i) => {
-            const end = .06 + .88 * i / (icons.length - 1);
-            const point = curve.getPointAtLength(total * end * progress);
-            icon.setAttribute('x', point.x - 31);
-            icon.setAttribute('y', point.y - 31);
-        });
-        place(1);
+    // The LuckyTools wheel turns into SmoothMotion's, once, when it is seen. The two buttons switch it by hand.
+    const wheel = document.querySelector('.sm-wheel');
+    if (wheel) {
+        const buttons = wheel.querySelectorAll('button');
+        const show = (app) => {
+            wheel.dataset.app = app;
+            buttons.forEach((button) => button.setAttribute('aria-pressed', button.dataset.app === app));
+        };
+        let turn = 0;
+        let seen = null;
+        buttons.forEach((button) => button.addEventListener('click', () => {
+            clearTimeout(turn);
+            if (seen) seen.disconnect();
+            show(button.dataset.app);
+        }));
         if (!still.matches && 'IntersectionObserver' in window) {
-            const seen = new IntersectionObserver(([entry]) => {
-                if (!entry.isIntersecting) return;
+            show('pr');
+            seen = new IntersectionObserver((entries) => {
+                if (!entries[entries.length - 1].isIntersecting) return;
                 seen.disconnect();
-                const start = performance.now();
-                requestAnimationFrame(function step(now) {
-                    const t = Math.min(1, Math.max(0, (now - start) / 1300));
-                    place(1 - Math.pow(1 - t, 4));
-                    if (t < 1) requestAnimationFrame(step);
-                });
-            }, { threshold: .35 });
-            seen.observe(curve.closest('.sm-alt-graph'));
+                turn = setTimeout(show, 1400, 'ae');
+            }, { threshold: .5 });
+            seen.observe(wheel);
         }
     }
 
