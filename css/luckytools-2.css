@@ -104,6 +104,8 @@
 }
 .lt2-meta { display: flex; flex-wrap: wrap; gap: 8px; }
 .lt2-meta .hero-platform-badges { margin: 0; }
+.lt2-copy .lt2-claim { margin: 14px 0 14px; color: #fff; font: 700 clamp(22px, 2.3vw, 30px)/1.15 'Outfit', sans-serif; letter-spacing: -.02em; text-wrap: balance; }
+.lt2-copy .lt2-claim span { color: #ff9d00; font-weight: 800; text-shadow: 0 0 18px rgba(255, 157, 0, .18); }
 
 .lt2-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 18px; }
 .lt2-price > strong { font: 800 46px/1 'Outfit', sans-serif; letter-spacing: -.035em; }
