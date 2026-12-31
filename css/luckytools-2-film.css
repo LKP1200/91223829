@@ -1,0 +1,46 @@
+/* LuckyTools 2 film: first thing under the hero, as wide as the cards that follow. */
+.lt2-film {
+    margin-bottom: 84px;
+    padding: 14px;
+    border-radius: 38px;
+    background: linear-gradient(#fff, #f1f1f4);
+    box-shadow:
+        inset 0 1px 0 #fff,
+        0 0 0 1px rgba(17, 17, 17, .1),
+        0 2px 6px rgba(17, 17, 17, .06),
+        0 34px 80px -18px rgba(17, 17, 17, .34);
+}
+.lt2-film .lt2-intro-video {
+    overflow: hidden;
+    border: 0;
+    border-radius: 24px;
+    background: #ececef;
+    box-shadow: 0 0 0 1px rgba(17, 17, 17, .12) !important;
+}
+/* The poster has its title in the middle, so the button sits on the row of wheels below it. */
+.lt2-film-play {
+    position: absolute;
+    left: 50%;
+    top: 72.2%;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 19px 28px;
+    border-radius: 10px;
+    color: #0b0b0b;
+    background: #ff9d00;
+    box-shadow: 0 12px 30px rgba(17, 17, 17, .34);
+    font: 700 16px/1 'Inter', sans-serif;
+    white-space: nowrap;
+    transform: translate(-50%, -50%);
+    transition: background .18s;
+}
+.lt2-film-play small { font: 600 14px/1 'Inter', sans-serif; font-variant-numeric: tabular-nums; opacity: .72; }
+.lt2-intro-play:hover .lt2-film-play { background: #ffb33e; }
+@media (max-width: 900px) { .lt2-film { margin-bottom: 56px; padding: 10px; border-radius: 30px; } .lt2-film .lt2-intro-video { border-radius: 20px; } }
+@media (max-width: 560px) {
+    .lt2-film { padding: 7px; border-radius: 22px; }
+    .lt2-film .lt2-intro-video { border-radius: 15px; }
+    .lt2-film-play { top: 75%; gap: 8px; padding: 12px 16px; font-size: 13px; }
+    .lt2-film-play small { font-size: 12px; }
+}

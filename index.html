@@ -778,7 +778,8 @@
     <link rel="stylesheet" href="css/purchase-modal.css?v=3">
     <link rel="stylesheet" href="css/payment-methods.css?v=3">
     <link rel="stylesheet" href="css/footer-unified.css?v=2">
-    <link rel="stylesheet" href="css/luckytools-2.css?v=13">
+    <link rel="stylesheet" href="css/luckytools-2.css?v=15">
+    <link rel="stylesheet" href="css/luckytools-2-film.css?v=4">
     <link rel="stylesheet" href="css/smoothmotion.css?v=4">
     <script src="assets/js/holiday-offer.js?v=7"></script>
     <script src="assets/js/luckytools-2.js?v=5"></script>
@@ -1032,6 +1033,16 @@
 
         <!-- WHAT'S NEW IN LUCKYTOOLS 2 -->
         <section class="lt2-new" id="new" aria-labelledby="new-title">
+            <div class="lt2-film hero-video-minimal">
+                <div class="video-stack">
+                    <div class="premium-video-wrapper video-layer active lt2-intro-video">
+                        <video data-click-to-play preload="none" playsinline controlslist="nodownload" poster="assets/images/luckytools-2-menu.jpg" aria-label="LuckyTools 2 round menu video">
+                            <source src="assets/videos/luckytools-2-menu.mp4" type="video/mp4">
+                        </video>
+                        <button class="lt2-intro-play" type="button" aria-label="Watch the LuckyTools 2 video"><span class="lt2-film-play" aria-hidden="true"><i class="fas fa-play"></i>Watch the video <small>1:06</small></span></button>
+                    </div>
+                </div>
+            </div>
             <h2 id="new-title">Titles, counters and timers, without leaving Premiere</h2>
             <div class="lt2-demos">
                 <article>
@@ -1052,23 +1063,15 @@
             </div>
 
             <div class="lt2-feature">
-                <div class="lt2-panel" data-demo-curve aria-hidden="true">
-                    <svg viewBox="0 0 640 420">
-                        <text class="fx-head" x="24" y="34">Effect Controls</text>
-                        <path class="fx-line" d="M0 54H640M250 54V420"/>
-                        <text class="fx-badge" x="24" y="90">fx</text><text class="fx-name" x="52" y="90">Pop In</text>
-                        <text class="fx-prop" x="52" y="130">Position</text><text class="fx-prop" x="52" y="170">Scale</text>
-                        <path class="fx-line" d="M250 104H640M250 144H640M250 184H640"/>
-                        <path class="fx-key" d="M300 116l9 9-9 9-9-9ZM590 116l9 9-9 9-9-9ZM300 156l9 9-9 9-9-9ZM590 156l9 9-9 9-9-9Z"/>
-                        <path class="fx-grid" d="M250 238H640M250 366H640"/>
-                        <path class="fx-handle" d="M300 366L340 187M590 238L445 238"/>
-                        <path class="fx-curve" d="M300 366C340 187 445 238 590 238"/>
-                        <circle class="fx-grip" cx="340" cy="187" r="5"/><circle class="fx-grip" cx="445" cy="238" r="5"/>
-                        <path class="fx-key" d="M300 357l9 9-9 9-9-9ZM590 229l9 9-9 9-9-9Z"/>
-                        <path class="fx-playhead" data-playhead d="M0 60V420"/><circle class="fx-dot" data-dot r="7"/>
-                        <rect class="fx-monitor" x="24" y="212" width="202" height="164" rx="8"/>
-                        <g data-subject><rect class="fx-subject" x="-46" y="-46" width="92" height="92" rx="18"/></g>
-                    </svg>
+                <div class="hero-video-minimal">
+                    <div class="video-stack">
+                        <div class="premium-video-wrapper video-layer active lt2-intro-video">
+                            <video id="lt2IntroVideo" data-click-to-play preload="none" playsinline controlslist="nodownload" poster="assets/images/luckytools-2-intro.jpg" aria-label="LuckyTools 2 video">
+                                <source src="assets/videos/luckytools-2-intro-v5.mp4" type="video/mp4">
+                            </video>
+                            <button class="lt2-intro-play" type="button" aria-label="Play the video"><span class="inline-youtube-hero-play" aria-hidden="true"><i class="fas fa-play"></i></span></button>
+                        </div>
+                    </div>
                 </div>
                 <div class="lt2-feature-copy">
                     <h2>Your presets arrive exactly as you saved them</h2>
@@ -1118,29 +1121,10 @@
                 </article>
             </div>
         </section>
-
-        <!-- LUCKYTOOLS 1 -->
-        <section class="lt2-story" aria-labelledby="story-title">
-            <div>
-                <h2 id="story-title">It started with LuckyTools 1</h2>
-                <p>Nine panels and seven updates, shaped by editors who told us what slowed them down. LuckyTools 2 is built on that work.</p>
-                <a href="releases.html">See every update since the first version</a>
-            </div>
-            <div class="hero-video-minimal">
-                <div class="video-stack">
-                    <div class="premium-video-wrapper video-layer active lt2-intro-video">
-                        <video id="lt2IntroVideo" data-click-to-play preload="none" playsinline controlslist="nodownload" poster="assets/images/luckytools-2-intro.jpg" aria-label="LuckyTools 2 video">
-                            <source src="assets/videos/luckytools-2-intro-v5.mp4" type="video/mp4">
-                        </video>
-                        <button class="lt2-intro-play" type="button" aria-label="Play the video"><span class="inline-youtube-hero-play" aria-hidden="true"><i class="fas fa-play"></i></span></button>
-                    </div>
-                </div>
-            </div>
-        </section>
         <script>
-            (function () {
-                const video = document.getElementById('lt2IntroVideo');
-                const button = document.querySelector('.lt2-intro-play');
+            document.querySelectorAll('.lt2-intro-video').forEach(function (frame) {
+                const video = frame.querySelector('video');
+                const button = frame.querySelector('.lt2-intro-play');
                 const file = video.querySelector('source').getAttribute('src');
                 let requested = false;
 
@@ -1190,13 +1174,16 @@
                     video.play().catch(function () {});
                     video.focus();
                 });
+                video.addEventListener('play', function () {
+                    document.querySelectorAll('.lt2-intro-video video').forEach(function (other) { if (other !== video) other.pause(); });
+                });
                 video.addEventListener('ended', function () {
                     if (document.fullscreenElement) document.exitFullscreen();
                     video.controls = false;
                     video.load();
                     button.hidden = false;
                 });
-            })();
+            });
         </script>
 
         <!-- REVIEWS SECTION -->
