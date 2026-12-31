@@ -394,3 +394,11 @@
 .lt2-details:hover, .lt2-details:focus-visible { background: #ff9d00; color: #111; }
 .lt2-details:hover i, .lt2-details:focus-visible i { color: #111; }
 @media (max-width: 900px) { .lt2-details { position: static; width: max-content; margin: 0 auto 18px; } .lt2-wheel-wrap { display: grid; justify-items: center; } }
+
+/* Home video: poster with a play button, plays with sound on click. */
+.lt2-story .lt2-intro-video { overflow: hidden; background: #000; }
+.lt2-intro-video video { width: 100%; height: 100%; display: block; object-fit: cover; }
+.lt2-intro-play { position: absolute; inset: 0; z-index: 4; width: 100%; padding: 0; border: 0; border-radius: inherit; background: transparent; cursor: pointer; }
+.lt2-intro-play[hidden] { display: none; }
+.lt2-intro-play:focus-visible { outline: 3px solid #ff9d00; outline-offset: -4px; }
+.lt2-story .hero-video-minimal:has(.lt2-intro-video) { padding-right: 0; }
