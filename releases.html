@@ -257,6 +257,8 @@
         .release-library-download.release-library-old { background: transparent !important; color: #d6d6d6 !important; border: 1px solid #3a3a3a !important; box-shadow: none !important; }
         .release-library-download.release-library-old * { color: inherit !important; }
         .release-note-group li a { color: #ff9d00; text-decoration: underline; }
+        .release-entry-203 .release-entry-header { cursor: default; }
+        .release-entry-203 .release-entry-header::after { display: none !important; }
     </style>
     <link rel="stylesheet" href="assets/css/site-refresh.css?v=14">
     <link rel="stylesheet" href="css/luckytools-2.css?v=8">
@@ -323,7 +325,7 @@
                     <h1>LuckyTools 2 <span style="color: var(--accent-color);">New version</span></h1>
                     <p>A new generation of LuckyTools, with a round menu at your cursor and many surprises to discover. Every LuckyTools 1 update is still listed below.</p>
                     <div class="release-status-row">
-                        <span class="release-status-pill"><i class="fas fa-circle-check"></i> Latest version: 2.0.2</span>
+                        <span class="release-status-pill"><i class="fas fa-circle-check"></i> Latest version: 2.0.3</span>
                         <span class="release-status-pill"><i class="fab fa-windows"></i> Windows</span>
                         <span class="release-status-pill"><i class="fas fa-video"></i> Premiere Pro 2026+</span>
                     </div>
@@ -347,7 +349,7 @@
                     </a>
                 </div>
 
-                <div class="release-hero-release-card" role="img" aria-label="LuckyTools version 2.0.2">
+                <div class="release-hero-release-card" role="img" aria-label="LuckyTools version 2.0.3">
                     <div class="release-hero-release-content">
                         <i class="fas fa-clover" aria-hidden="true"></i>
                         <small>New version</small>
@@ -359,13 +361,26 @@
             </section>
 
             <section class="release-timeline" aria-label="Update history">
+                <article class="release-entry release-entry-203">
+                    <span class="release-marker" aria-hidden="true"></span>
+                    <div class="release-entry-header">
+                        <div>
+                            <div class="release-version">
+                                <h2>Version 2.0.3</h2>
+                                <span class="release-badge">Latest version</span>
+                            </div>
+                            <p class="release-subtitle">Bug fixes.</p>
+                        </div>
+                    </div>
+                </article>
+
                 <details class="release-entry release-entry-202" open>
                     <span class="release-marker" aria-hidden="true"></span>
                     <summary class="release-entry-header">
                         <div>
                             <div class="release-version">
                                 <h2>Version 2.0.2</h2>
-                                <span class="release-badge">Latest version</span>
+                                <span class="release-badge release-badge-muted">Previous update</span>
                             </div>
                             <p class="release-subtitle">The radial menu now has two pages, and presets are faster to apply.</p>
                         </div>
